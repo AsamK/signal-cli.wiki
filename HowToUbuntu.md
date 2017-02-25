@@ -22,7 +22,7 @@ Enter `./signal-cli -u +4915151111111 register` on the command line. If all goes
 +491515111111 is thus the phone number that will be used by the signal-cli installation.
 
 After a few seconds, you will receive an SMS on the cell phone with phone number +4915151111111 that contains the verification code (123-456 in this example):
-> Your TextSecure verification code: 123-456
+> Your TextSecure verification code: **123-456**
 > 25 Feb. 2017 10:52
 
 2. Verify your phone number
@@ -40,7 +40,7 @@ Enter `./signal-cli -u +4915151111111 receive`. This gets more output after a fe
 `Envelope from: +4915152222222 (device: 1)`
 `Timestamp: 1488016532387 (2017-02-25T09:55:32.387Z)`
 `Message timestamp: 1488016532387 (2017-02-25T09:55:32.387Z)`
-`Body: First reply to the CLI`
+`Body: **First reply to the CLI**`
 
 `Envelope from: +4915152222222 (device: 1)`
 `Timestamp: 1488017026720 (2017-02-25T10:03:46.720Z)`

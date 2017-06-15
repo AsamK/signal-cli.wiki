@@ -14,3 +14,7 @@ Welcome to the signal-cli wiki!
 * Simple integration with Check_MK / OMD
 
   https://github.com/mh-g/check-mk_signal-cli
+
+* PAM authentication integration
+
+  https://github.com/kb100/signal-authenticator

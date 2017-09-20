@@ -32,3 +32,8 @@ Mind the fact that signal.service executes the signal-cli with "--config /var/li
 If you registered with user signal-cli, remove the config option.
 
 Make sure to use "--dbus-system" with the send command, the service will be autostarted by dbus the first time it is requested.
+
+To avoid the startup time of the JVM for the dbus client, you can use any dbus capable program to send messages via the signal-cli dbus daemon.
+Example with `dbus-send`:
+
+    dbus-send --session --type=method_call --print-reply --dest="org.asamk.Signal" /org/asamk/Signal org.asamk.Signal.sendMessage string:MessageText array:string: string:RECIPIENT

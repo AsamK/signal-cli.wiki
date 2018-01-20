@@ -22,3 +22,6 @@ Welcome to the signal-cli wiki!
 * PAM authentication integration
 
   https://github.com/kb100/signal-authenticator
+
+* Python script to forward signal messages via mail or SMS
+  https://github.com/pippcat/signalbot/

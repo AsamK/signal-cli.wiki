@@ -1,8 +1,9 @@
-Welcome to the signal-cli wiki!
+## Welcome to the signal-cli wiki!
 
-[[Getting up and running on Ubuntu|HowToUbuntu]]
+See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cli.1.adoc) and 
+[[Getting up and running on Ubuntu|HowToUbuntu]].
 
-## signal-cli scripts/examples
+### signal-cli scripts/examples
 * Bash scripts:
 
   https://github.com/meribold/signal-cli.bash  (with message notification)  

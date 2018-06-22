@@ -23,3 +23,6 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
 
   https://github.com/kb100/signal-authenticator
 
+* A module for a popular IRC bouncer
+
+  https://github.com/poppyschmo/znc-signal

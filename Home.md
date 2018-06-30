@@ -26,3 +26,7 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
 * A module for a popular IRC bouncer
 
   https://github.com/poppyschmo/znc-signal
+
+* A Curses-backed terminal interface for Signal 
+
+  https://github.com/jwoglom/signal-curses

@@ -30,3 +30,7 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
 * A Curses-backed terminal interface for Signal 
 
   https://github.com/jwoglom/signal-curses
+
+* GNU Emacs client
+
+  https://github.com/mrkrd/signal-msg

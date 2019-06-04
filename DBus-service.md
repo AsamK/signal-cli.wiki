@@ -65,8 +65,9 @@ systemctl reload dbus.service
 systemctl enable signal-cli@<INSERT_YOUR_NUMBER>.service
 systemctl start signal-cli@<INSERT_YOUR_NUMBER>.service
 ```
-Make sure to use "--dbus-system" and "--dbusname 'org.asamk.Signal_NUMBER'" with the send command.
+Make sure to use "--dbus-system" and "--dbusname 'org.asamk.Signal_NUMBER'" with the send command:
 
+```signal-cli --dbus-system --busname "org.asamk.Signal_<INSERT_YOUR_NUMBER>" send -m "Message" [RECIPIENT [RECIPIENT ...]] [-a [ATTACHMENT [ATTACHMENT ...]]]```
 
 ### Receive messages from signal-cli daemon
 The signal-cli daemon publishes new messages to dbus.

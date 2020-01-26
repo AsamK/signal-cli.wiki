@@ -4,6 +4,8 @@
         
    This shows a "tsdevice:/…" link, if you want to connect to another signal-cli instance, you can just use this link. If you want to link to and Android device, create a QR code with the link (e.g. with [qrencode](https://fukuchi.org/works/qrencode/)) and scan that in the Signal Android app.
 
+   For a tutorial for linux see: https://mark.benschop.me/blog/?p=122 (uses qrencode)
+
 * Add another device
 
       signal-cli -u USERNAME addDevice --uri "tsdevice:/…"

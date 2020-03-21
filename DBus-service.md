@@ -38,6 +38,8 @@ Example with `dbus-send`:
 
     dbus-send --session --type=method_call --print-reply --dest="org.asamk.Signal" /org/asamk/Signal org.asamk.Signal.sendMessage string:MessageText array:string: string:RECIPIENT
 
+For an example of sending a group message through the dbus interface, see [#272](https://github.com/AsamK/signal-cli/issues/272).
+
 
 ### Receive messages from signal-cli daemon
 The signal-cli daemon publishes new messages to dbus.

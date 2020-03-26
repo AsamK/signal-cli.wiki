@@ -3,11 +3,11 @@ For dbus support you need jni/unix-java.so installed on your system (Debian: lib
 
 * Run in daemon mode (dbus session bus)
 
-          signal-cli -u USERNAME daemon
+      signal-cli -u USERNAME daemon
 
 * Send a message via dbus
 
-          signal-cli --dbus send -m "Message" [RECIPIENT [RECIPIENT ...]] [-a [ATTACHMENT [ATTACHMENT ...]]]
+      signal-cli --dbus send -m "Message" [RECIPIENT [RECIPIENT ...]] [-a [ATTACHMENT [ATTACHMENT ...]]]
 
 ### System bus
 

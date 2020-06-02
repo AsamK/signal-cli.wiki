@@ -60,9 +60,3 @@ signal = bus.get('org.asamk.Signal')
 signal.onMessageReceived = msgRcv
 loop.run()
 ```
-
-### Automate the installation
-Here is a Python script to automate the installation of signal-cli for using with the DBus service. This scripts installs signal-cli, setup the DBus service and helps you add an account (either as master or slave device).
-Must be run with superuser rights ('sudo').
-
-[InstallSignalEN.py](https://gist.github.com/Vic3198/f0c9e17ef3d70e7b8c066bfd8cf4db2d)

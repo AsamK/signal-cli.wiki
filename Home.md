@@ -29,10 +29,25 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
 
   https://github.com/poppyschmo/znc-signal
 
-* A Curses-backed terminal interface for Signal 
-
-  https://github.com/jwoglom/signal-curses
-
-* GNU Emacs client
+* Send Signal messages from GNU Emacs
 
   https://github.com/mrkrd/signal-msg
+
+* Weechat plugin
+
+  https://github.com/thefinn93/signal-weechat
+
+
+### Terminal / TUI clients
+
+* A simple terminal user interface for Signal
+
+  https://github.com/isamert/scli/
+
+* A TUI for signal messenger, written in Go 
+
+  https://github.com/derricw/siggo
+
+* A Curses-backed terminal interface for Signal
+
+  https://github.com/jwoglom/signal-curses

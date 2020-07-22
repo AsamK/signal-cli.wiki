@@ -14,7 +14,6 @@
 
       signal-cli -u USERNAME receive
 
-   For a tutorial for linux see: https://mark.benschop.me/blog/?p=122 (uses qrencode)
 
 * Add another device
 

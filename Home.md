@@ -3,6 +3,8 @@
 See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cli.1.adoc) and 
 [[Getting up and running on Ubuntu|HowToUbuntu]].
 
+If you are on Windows see [How to install Signal without a smartphone](https://gist.github.com/szepeviktor/2c6a19cb91c4bb561369707f22bcf413).
+
 ### signal-cli scripts/examples
 * Bash scripts:
 

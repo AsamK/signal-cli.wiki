@@ -89,3 +89,14 @@ $reactor->run();
 
 exit 0;
 ```
+
+### `dbus` on macOS
+
+To get the daemon to run properly on macOS (10.15.6) I had to install `dbus` (available on [Homebrew](https://brew.sh/)):
+
+```shell
+brew install dbus
+brew services start dbus
+```
+
+Then restart.

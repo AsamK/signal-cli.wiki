@@ -100,3 +100,9 @@ brew services start dbus
 ```
 
 Then restart.
+
+### Troubleshooting
+
+#### Cannot Resolve Session Bus Address
+
+Environment variable `DBUS_SESSION_BUS_ADDRESS` needs to be set. See [#258](https://github.com/AsamK/signal-cli/issues/258) and this [blog post](https://antranigv.am/weblog_en/posts/freebsd-signal-cli-scli/) for setting it on BSD.

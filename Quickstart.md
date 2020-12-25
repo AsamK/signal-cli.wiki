@@ -88,5 +88,3 @@ Must be run with superuser rights ('sudo').
 - [A short guide](https://gist.github.com/szepeviktor/2c6a19cb91c4bb561369707f22bcf413) for registering a new account with signal-cli on windows, and linking it with signal-desktop.
 - [Guide](https://community.signalusers.org/t/using-signal-desktop-without-android-device/390) for old version of signal-desktop (pre-electron). To get to the html source described there in the current signal-desktop, go to View -> Toggle Developer Tools
 
-### Resolving DBus issues on FreeBSD
-If using the dbus functionality on FreeBSD throws errors, you might need to set the `DBUS_SESSION_BUS_ADDRESS` variable. Detailed instructions in a [blog post](https://antranigv.am/weblog_en/posts/freebsd-signal-cli-scli).

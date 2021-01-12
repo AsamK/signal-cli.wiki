@@ -1,6 +1,7 @@
 signal-cli can run in daemon mode and provides an experimental dbus interface.
 
-`MacOS users can do the following:
+`
+MacOS users can do the following:
 
 * brew install dbus
 * brew services start dbus

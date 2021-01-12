@@ -1,12 +1,5 @@
 signal-cli can run in daemon mode and provides an experimental dbus interface.
 
-`
-MacOS users can do the following:
-
-* brew install dbus
-* brew services start dbus
-* RESTART YOUR MACHINE (I dont know why this is needed, but i struggled a bit with multiple things which did not work. A restart worked and no other changes were needed)
-`
 * Run in daemon mode (dbus session bus)
 
       signal-cli -u USERNAME daemon
@@ -14,6 +7,14 @@ MacOS users can do the following:
 * Send a message via dbus
 
       signal-cli --dbus send -m "Message" [RECIPIENT [RECIPIENT ...]] [-a [ATTACHMENT [ATTACHMENT ...]]]
+
+### MacOS
+
+MacOS users can run the following commands if needed:
+
+* brew install dbus
+* brew services start dbus
+* RESTART YOUR MACHINE (I dont know why this is needed, but i struggled a bit with multiple things which did not work. A restart worked and no other changes were needed)
 
 ### System bus
 

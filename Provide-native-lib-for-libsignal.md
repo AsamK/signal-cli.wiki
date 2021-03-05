@@ -5,7 +5,7 @@ Do note that signal-cli already comes pre-bundled with the linux (gnu libc) x86_
 
 # libsignal-client
 ### Building libsignal-client yourself
-Go to the releases page and download the source for the libsignal-client version used by signal-cli. 
+Go to the releases page and download the source for the libsignal-client version used by signal-cli (Check the version of signal-client....jar in the signal-cli lib folder). 
 
 You will need to install the following software:
 - JDK

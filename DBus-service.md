@@ -1,3 +1,5 @@
+See also: [DBus man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cli-dbus.5.adoc).
+
 signal-cli can run in daemon mode and provides an experimental dbus interface.
 
 * Run in daemon mode (dbus session bus)

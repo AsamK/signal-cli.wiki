@@ -53,3 +53,8 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
 * A Curses-backed terminal interface for Signal
 
   https://github.com/jwoglom/signal-curses
+
+* A PHP client for Signal
+
+  https://github.com/merlinthemagic/MTM-Signal
+

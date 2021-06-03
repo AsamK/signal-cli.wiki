@@ -35,6 +35,10 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
 
   https://github.com/mrkrd/signal-msg
 
+* A PHP client for Signal
+
+  https://github.com/merlinthemagic/MTM-Signal
+
 * Weechat plugin
 
   https://github.com/thefinn93/signal-weechat
@@ -54,7 +58,4 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
 
   https://github.com/jwoglom/signal-curses
 
-* A PHP client for Signal
-
-  https://github.com/merlinthemagic/MTM-Signal
 

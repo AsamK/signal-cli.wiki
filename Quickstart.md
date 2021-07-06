@@ -35,7 +35,7 @@ on the command line. If all goes well, there is no reply. Execution takes a few 
 
 After a few seconds, you will receive an SMS on the cell phone with phone number +4915151111111 that contains the verification code (123-456 in this example):
 
-> Your TextSecure verification code: **123-456**
+> SIGNAL: Your code is:  **123-456**
 > 25 Feb. 2017 10:52
 
 Note: You can register Signal using a land line number. In this case you can skip SMS verification process and jump directly to the voice call verification by adding the `--voice` switch at the end of above register command.

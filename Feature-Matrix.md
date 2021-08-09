@@ -7,49 +7,51 @@
 |>     setGroupBlocked                | ✅ | ✅ | ✅
 | daemon                              | ✅ | ❌ | ✅
 | getUserStatus                       | ✅ | ❔ | ❔
-| joinGroup                           | ✅ | ❔ | ❔
+| joinGroup                           | ✅ | ✅ | ✅
 | link                                | ✅ | ❔ | ❔
 | listContacts                        | ✅ | ❔ | ❔
 | listDevices                         | ✅ | ❔ | ❔
-| listGroups                          | ✅ | ❔ | ❔
+| listGroups                          | ✅ | ❔ | ✅
 | listIdentities                      | ✅ | ❔ | ❔
-| >    listNumbers                    | ✅ | ❔ | ❔
-| quitGroup                           | ✅ | ❔ | ❔
+| >    listNumbers                    | ✅ | ❔ | ✅
+| quitGroup                           | ✅ | ✅ | ✅
 | register                            | ✅ | ✅ | ✅
-| remoteDelete                        | ✅ | ✅ | ❔
-| >     sendGroupRemoteDeleteMessage  | ✅ | ❔ | ❔
-| >     sendRemoteDeleteMessage       | ✅ | ❔ | ❔
-| removeDevice                        | ✅ | ❔ | ❔
-| removePin                           | ✅ | ❔ | ❔
+| remoteDelete                        | ✅ | ✅ | ✅
+| >     sendGroupRemoteDeleteMessage  | ✅ | ✅ | ✅
+| >     sendRemoteDeleteMessage       | ✅ | ✅ | ✅
+| removeDevice                        | ✅ | ❌ | ❌
+| removePin                           | ✅ | ❔ | ❌
 | send                                | ✅ | ✅ | ✅
-| >   sendEndSessionMessage           | ✅ | ❔ | ❔
+| >   sendEndSessionMessage           | ✅ | ✅ | ✅
 | >   sendMessage                     | ✅ | ✅ | ✅
 | >   sendMessageWithAttachments      | ✅ | ❔ | ✅
 | >   sendGroupMessage                | ✅ | ✅ | ✅
-| >   sendNoteToSelfMessage           | ✅ | ❔ | ❔
+| >   sendNoteToSelfMessage           | ✅ | ✅ | ✅
 | >   expiresInSeconds                | ❌ | ❌ | ❌
 | >   groupCallUpdate                 | ❌ | ❌ | ❌
 | >   payment                         | ❌ | ❌ | ❌
 | >   preview                         | ❌ | ❌ | ❌
 | >   sticker                         | ❌ | ❌ | ❌
 | >   viewOnce                        | ❌ | ❌ | ❌
-| sendContacts                        | ✅ | ❔ | ❔
-| sendReaction                        | ✅ | ❔ | ❔
-| >  sendMessageReaction              | ✅ | ❔ | ❔
-| >  sendGroupMessageReaction         | ✅ | ❔ | ❔
-| sendSyncRequest                     | ✅ | ❔ | ❔
-| sendTyping                          | ✅ | ✅ | ❔
-| setPin                              | ✅ | ❔ | ❔
-| trust                               | ✅ | ❔ | ❔
-| unblock                             | ✅ | ❔ | ❔
-| unregister                          | ✅ | ❔ | ❔
-| updateAccount                       | ✅ | ❔ | ❔
+| sendContacts                        | ✅ | ❔ | ❌
+| sendReaction                        | ✅ | ✅ | ✅
+| >  sendMessageReaction              | ✅ | ✅ | ✅
+| >  sendGroupMessageReaction         | ✅ | ✅ | ✅
+| sendSyncRequest                     | ✅ | ❔ | ❌
+| sendTyping                          | ❌ | ❌ | ❌
+| setPin                              | ✅ | ❔ | ❌
+| trust                               | ✅ | ❔ | ❌
+| unblock                             | ✅ | ❔ | ✅
+|>     setContactBlocked=false        | ✅ | ✅ | ✅
+|>     setGroupBlocked=false          | ✅ | ✅ | ✅
+| unregister                          | ✅ | ❔ | ❌
+| updateAccount                       | ✅ | ❔ | ❌
 | updateContact                       | ✅ | ❔ | ❔
-| >   setContactName                  | ✅ | ❔ | ❔
-| updateGroup                         | ✅ | ❔ | ❔
-| updateProfile                       | ✅ | ❔ | ❔
-| uploadStickerPack                   | ✅ | ❔ | ❔
-| verify                              | ✅ | ❔ | ❔
+| >   setContactName                  | ✅ | ❔ | ✅
+| updateGroup                         | ✅ | ✅ | ✅
+| updateProfile                       | ✅ | ✅ | ✅
+| uploadStickerPack                   | ✅ | ❔ | ❌
+| verify                              | ✅ | ❔ | ❌
 | version                             | ✅ | ❔ | ✅
 
 # Signals

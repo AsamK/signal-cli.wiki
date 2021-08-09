@@ -39,7 +39,7 @@
 | >  sendMessageReaction              | ✅ | ✅ | ✅
 | >  sendGroupMessageReaction         | ✅ | ✅ | ✅
 | sendSyncRequest                     | ✅ | ❔ | ❌
-| sendTyping                          | ❌ | ❌ | ❌
+| sendTyping                          | ✅ | ❌ | ❌
 | setPin                              | ✅ | ❔ | ❌
 | trust                               | ✅ | ❔ | ❌
 | unblock                             | ✅ | ❔ | ✅

@@ -57,17 +57,20 @@
 # Signals
 | feature | plaintext CLI | json CLI | dbus |
 |---------|:-------------:|:--------:|:----:|
-| MessageReceived             | ✅ | ✅ | ✅
-| > receive attachments       | ✅ | ❔ | ✅
-| ReceiptReceived             | ✅ | ✅ | ✅
-| SyncMessageReceived         | ✅ | ✅ | ✅
+| CallMessageReceived                 | ❌ | ❌ | ❌
+| MessageReceived                     | ✅ | ✅ | ✅
+| > receive attachments               | ✅ | ❔ | ✅
+| OutgoingPaymentMessageReceived      | ✅ | ✅ | ✅
+| ReceiptReceived                     | ✅ | ✅ | ✅
+| SyncMessageReceived                 | ✅ | ✅ | ✅
+| TypingMessageReceived               | ❌ | ❌ | ❌
 
 # TODO
 | feature | plaintext CLI | json CLI | dbus |
 |---------|:-------------:|:--------:|:----:|
-| Call messages             | ❌ | ❌ | ❌
-| Mentions                  | ❌ | ❌ | ❌
-| Payment Notifications     | ❌ | ❌ | ❌
-| Quotes                    | ❌ | ❌ | ❌
-| Quoted Attachments        | ❌ | ❌ | ❌
-| Typing messages           | ❌ | ❌ | ❌
+| Call messages                       | ❌ | ❌ | ❌
+| Mentions                            | ❌ | ❌ | ❌
+| Payment Notifications               | ❌ | ❌ | ❌
+| Quotes                              | ❌ | ❌ | ❌
+| Quoted Attachments                  | ❌ | ❌ | ❌
+| Typing messages                     | ❌ | ❌ | ❌

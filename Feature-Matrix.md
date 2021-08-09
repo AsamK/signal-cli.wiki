@@ -56,9 +56,7 @@
 | feature | plaintext CLI | json CLI | dbus |
 |---------|:-------------:|:--------:|:----:|
 | MessageReceived             | ✅ | ✅ | ✅
-| > receive attachments       | ✅ | ❔ | ❔
-| > receive mentions          | ✅ | ❔ | ❔
-| > receive typing indicators | ✅ | ✅ | ❔
+| > receive attachments       | ✅ | ❔ | ✅
 | ReceiptReceived             | ✅ | ✅ | ✅
 | SyncMessageReceived         | ✅ | ✅ | ✅
 
@@ -70,3 +68,4 @@
 | Payment Notifications     | ❌ | ❌ | ❌
 | Quotes                    | ❌ | ❌ | ❌
 | Quoted Attachments        | ❌ | ❌ | ❌
+| Typing messages           | ❌ | ❌ | ❌

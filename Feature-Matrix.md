@@ -1,10 +1,10 @@
 # Commands
 | feature | plaintext CLI | json CLI | dbus |
 |---------|:-------------:|:--------:|:----:|
-| addDevice                           | ✅ | ❔ | ❔
-| block                               | ✅ | ❔ | ❔
-|>     setContactBlocked              | ✅ | ❔ | ❔
-|>     setGroupBlocked                | ✅ | ❔ | ❔
+| addDevice                           | ✅ | ❌ | ❌
+| block                               | ✅ | ✅ | ✅
+|>     setContactBlocked              | ✅ | ✅ | ✅
+|>     setGroupBlocked                | ✅ | ✅ | ✅
 | daemon                              | ✅ | ❌ | ✅
 | getUserStatus                       | ✅ | ❔ | ❔
 | joinGroup                           | ✅ | ❔ | ❔

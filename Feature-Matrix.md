@@ -5,7 +5,7 @@
 | block                               | ✅ | ✅ | ✅
 |>     setContactBlocked              | ✅ | ✅ | ✅
 |>     setGroupBlocked                | ✅ | ✅ | ✅
-| daemon                              | ✅ | ❌ | ✅
+| daemon<sup>2</sup>                              | ✅ | ❌ | ✅
 | getUserStatus                       | ✅ | ❔ | ❔
 | joinGroup                           | ✅ | ✅ | ✅
 | link                                | ✅ | ❔ | ❌
@@ -98,3 +98,4 @@
 
 # Notes
 1. Proposed <https://github.com/johnfreed/signal-cli>
+2. Runs daemon or communicates with running daemon.

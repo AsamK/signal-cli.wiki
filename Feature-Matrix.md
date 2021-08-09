@@ -74,7 +74,7 @@
 | Payment Notifications               | ❌ | ❌ | ❌
 | Quotes                              | ❌ | ❌ | ❌
 | Quoted Attachments                  | ❌ | ❌ | ❌
-| Typing messages                     | ❌ | ❌ | ❌
+| Receive typing messages             | ❌ | ❌ | ❌
 
 # Utilities
 | feature | plaintext CLI | json CLI | dbus |

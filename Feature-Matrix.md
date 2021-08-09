@@ -14,3 +14,9 @@
 |---------|:-------------:|:--------:|:----:|
 | Call messages             | ❌ | ❌ | ❌
 | Mentions                  | ❌ | ❌ | ❌
+| Payment Notifications                  | ❌ | ❌ | ❌
+| Quotes                  | ❌ | ❌ | ❌
+| Quoted Attachments                  | ❌ | ❌ | ❌
+
+
+

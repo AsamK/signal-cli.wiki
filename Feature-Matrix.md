@@ -60,7 +60,7 @@
 | CallMessageReceived                 | ❌ | ❌ | ❌
 | MessageReceived                     | ✅ | ✅ | ✅
 | > receive attachments               | ✅ | ❔ | ✅
-| OutgoingPaymentMessageReceived      | ✅ | ✅ | ✅
+| OutgoingPaymentMessageReceived      | ❌ | ❌ | ❌
 | ReceiptReceived                     | ✅ | ✅ | ✅
 | SyncMessageReceived                 | ✅ | ✅ | ✅
 | TypingMessageReceived               | ❌ | ❌ | ❌

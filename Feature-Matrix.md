@@ -8,7 +8,7 @@
 | daemon                              | ✅ | ❌ | ✅
 | getUserStatus                       | ✅ | ❔ | ❔
 | joinGroup                           | ✅ | ✅ | ✅
-| link                                | ✅ | ❔ | ❔
+| link                                | ✅ | ❔ | ❌
 | listContacts                        | ✅ | ❔ | ❔
 | listDevices                         | ✅ | ❔ | ❔
 | listGroups                          | ✅ | ❔ | ✅

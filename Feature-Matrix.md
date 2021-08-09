@@ -25,7 +25,7 @@
 | >   sendEndSessionMessage           | ✅ | ✅ | ✅
 | >   sendMessage                     | ✅ | ✅ | ✅
 | >   sendMessageWithAttachments      | ✅ | ❔ | ✅
-| >   send URL as attachment          | ❌ | ❌ | ✅
+| >   send URL as attachment          | ❌ | ❌ | ✅<sup>1</sup>
 | >   sendGroupMessage                | ✅ | ✅ | ✅
 | >   sendNoteToSelfMessage           | ✅ | ✅ | ✅
 | >   expiresInSeconds                | ❌ | ❌ | ❌
@@ -96,3 +96,5 @@
 | isMember                           | ❌ | ❌ | ✅
 | isRegistered                       | ❌ | ❌ | ✅
 
+# Notes
+1. Proposed <https://github.com/johnfreed/signal-cli>

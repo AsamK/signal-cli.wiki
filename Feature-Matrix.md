@@ -1,6 +1,6 @@
+# Commands
 | feature | plaintext CLI | json CLI | dbus |
 |---------|:-------------:|:--------:|:----:|
-# Commands
 | receive typing indicators | ✅ | ✅ | ❌
 | send typing indicators    | ❌ | ❌ | ❌
 | send replies              | ❌ | ❌ | ❌
@@ -10,5 +10,7 @@
 | receive attachments       | ✅ | ✅ | ✅
 | send attachments          | ✅ | ❔ | ✅
 # TODO
+| feature | plaintext CLI | json CLI | dbus |
+|---------|:-------------:|:--------:|:----:|
 | Call messages             | ❌ | ❌ | ❌
 | Mentions                  | ❌ | ❌ | ❌

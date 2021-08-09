@@ -74,3 +74,25 @@
 | Quotes                              | ❌ | ❌ | ❌
 | Quoted Attachments                  | ❌ | ❌ | ❌
 | Typing messages                     | ❌ | ❌ | ❌
+
+#Utilities
+| feature | plaintext CLI | json CLI | dbus |
+|---------|:-------------:|:--------:|:----:|
+| getAttachments                     | ✅ | ✅ | ✅
+| getContactName                     | ✅ | ✅ | ✅
+| getContactNumber                   | ✅ | ✅ | ✅
+| getDestination                     | ✅ | ✅ | ✅
+| getGroupId                         | ✅ | ✅ | ✅
+| getGroupIds                        | ✅ | ✅ | ✅
+| getGroupMembers                    | ✅ | ✅ | ✅
+| getGroupName                       | ✅ | ✅ | ✅
+| getMessage                         | ✅ | ✅ | ✅
+| getSender                          | ✅ | ✅ | ✅
+| getSource                          | ✅ | ✅ | ✅
+| getTimestamp                       | ✅ | ✅ | ✅
+| isContactBlocked                   | ❌ | ❌ | ✅
+| isGroupBlocked                     | ❌ | ❌ | ✅
+| isMember                           | ❌ | ❌ | ✅
+| isRegistered                       | ❌ | ❌ | ✅
+| send URL as attachment             | ❌ | ❌ | ✅
+

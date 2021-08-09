@@ -7,4 +7,4 @@
 | receive mentions          | ✅ | ✅ | ❌
 | send mentions             | ❔ | ❔ | ❔
 | receive attachments       | ✅ | ✅ | ✅
-| send attachments          | ❔ | ❔ | ❔
+| send attachments          | ✅ | ❔ | ✅

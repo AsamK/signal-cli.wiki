@@ -17,7 +17,7 @@
 | quitGroup                           | ✅ | ✅ | ✅
 | register                            | ✅ | ✅ | ✅
 | remoteDelete                        | ✅ | ✅ | ✅
-| >     sendGroupRemoteDeleteMessage  | ✅ | ✅ | ✅
+| >&nbsp;sendGroupRemoteDeleteMessage | ✅ | ✅ | ✅
 | >     sendRemoteDeleteMessage       | ✅ | ✅ | ✅
 | removeDevice                        | ✅ | ❌ | ❌
 | removePin                           | ✅ | ❔ | ❌

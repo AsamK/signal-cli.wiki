@@ -54,7 +54,7 @@
 
 # Signals
 | feature | daemon |  dbus |
-|---------|:-------------:|:--------:|------|
+|---------|:-------------:|------|
 | CallMessageReceived                 | ❌ | ❌
 | MessageReceived                     | ✅ | ✅
 | > receive attachments               | ✅ | ✅

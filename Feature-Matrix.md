@@ -53,15 +53,15 @@
 | version                             | ✅ | ❌ | ✅
 
 # Signals
-| feature | plaintext CLI | json CLI<sup>8</sup> | dbus |
+| feature | daemon |  dbus |
 |---------|:-------------:|:--------:|------|
-| CallMessageReceived                 | ❌ | ❌ | ❌
-| MessageReceived                     | ✅ | ✅ | ✅
-| > receive attachments               | ✅ | ❔ | ✅
-| OutgoingPaymentMessageReceived      | ❌ | ❌ | ❌
-| ReceiptReceived                     | ✅ | ✅ | ✅
-| SyncMessageReceived                 | ✅ | ✅ | ✅
-| TypingMessageReceived               | ❌ | ❌ | ❌
+| CallMessageReceived                 | ❌ | ❌
+| MessageReceived                     | ✅ | ✅
+| > receive attachments               | ✅ | ✅
+| OutgoingPaymentMessageReceived      | ❌ | ❌
+| ReceiptReceived                     | ✅ | ✅
+| SyncMessageReceived                 | ✅ | ✅
+| TypingMessageReceived               | ❌ | ❌
 
 # TODO
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |

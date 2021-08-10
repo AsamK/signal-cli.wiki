@@ -2,54 +2,55 @@
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |
 |---------|:-------------:|:--------:|------|
 | addDevice                           | ✅ | ❌ | ❌
-| block                               | ✅ | ✅ | ✅<sup>3</sup>
+| block                               | ✅ | ❌ | ✅<sup>3</sup>
 | daemon<sup>2</sup>                  | ✅ | ✅ | ✅
-| getUserStatus                       | ✅ | ❔ | ❔
-| joinGroup                           | ✅ | ✅ | ✅
-| link                                | ✅ | ❔ | ❌
-| listContacts                        | ✅ | ❔ | ❔
-| listDevices                         | ✅ | ❔ | ❔
-| listGroups                          | ✅ | ❔ | ✅
-| listIdentities                      | ✅ | ❔ | ❔
-| >    listNumbers                    | ✅ | ❔ | ✅
-| quitGroup                           | ✅ | ✅ | ✅
-| register                            | ✅ | ✅ | ✅
-| remoteDelete                        | ✅ | ✅ | ✅
-| >&nbsp;sendGroupRemoteDeleteMessage | ✅ | ✅ | ✅
-| >     sendRemoteDeleteMessage       | ✅ | ✅ | ✅
+| getUserStatus                       | ✅ | ✅ | ❔
+| joinGroup                           | ✅ | ❌ | ✅
+| link                                | ✅ | ❌ | ❌
+| listContacts                        | ✅ | ❌ | ❔
+| listDevices                         | ✅ | ❌ | ❔
+| listGroups                          | ✅ | ✅ | ✅
+| listIdentities                      | ✅ | ❌ | ❔
+| >    listNumbers                    | ✅ | ❌ | ✅
+| quitGroup                           | ✅ | ❌ | ✅
+| receive                             | ✅ | ✅ | ✅
+| register                            | ✅ | ❌ | ✅
+| remoteDelete                        | ✅ | ❌ | ✅
+| >&nbsp;sendGroupRemoteDeleteMessage | ✅ | ❌ | ✅
+| >     sendRemoteDeleteMessage       | ✅ | ❌ | ✅
 | removeDevice                        | ✅ | ❌ | ❌
-| removePin                           | ✅ | ❔ | ❌
-| send                                | ✅ | ✅ | ✅
-| >   sendEndSessionMessage           | ✅ | ✅ | ✅
-| >   sendMessage                     | ✅ | ✅ | ✅
-| >   sendMessageWithAttachments      | ✅ | ❔ | ✅
+| removePin                           | ✅ | ❌ | ❌
+| send                                | ✅ | ❌ | ✅
+| >   sendEndSessionMessage           | ✅ | ❌ | ✅
+| >   sendMessage                     | ✅ | ❌ | ✅
+| >   sendMessageWithAttachments      | ✅ | ❌ | ✅
 | >   send URL as attachment          | ❌ | ❌ | ✅<sup>1</sup>
-| >   sendGroupMessage                | ✅ | ✅ | ✅
-| >   sendNoteToSelfMessage           | ✅ | ✅ | ✅
+| >   sendGroupMessage                | ✅ | ❌ | ✅
+| >   sendNoteToSelfMessage           | ✅ | ❌ | ✅
 | >   expiresInSeconds                | ❌ | ❌ | ❌
 | >   groupCallUpdate                 | ❌ | ❌ | ❌
 | >   payment                         | ❌ | ❌ | ❌
 | >   preview                         | ❌ | ❌ | ❌
 | >   sticker                         | ❌ | ❌ | ❌
 | >   viewOnce                        | ❌ | ❌ | ❌
-| sendContacts                        | ✅ | ❔ | ❌
-| sendReaction                        | ✅ | ✅ | ✅
-| >  sendMessageReaction              | ✅ | ✅ | ✅
-| >  sendGroupMessageReaction         | ✅ | ✅ | ✅
-| sendSyncRequest                     | ✅ | ❔ | ❌
+| sendContacts                        | ✅ | ❌ | ❌
+| sendReaction                        | ✅ | ❌ | ✅
+| >  sendMessageReaction              | ✅ | ❌ | ✅
+| >  sendGroupMessageReaction         | ✅ | ❌ | ✅
+| sendSyncRequest                     | ✅ | ❌ | ❌
 | sendTyping                          | ✅ | ❌ | ❌
-| setPin                              | ✅ | ❔ | ❌
-| trust                               | ✅ | ❔ | ❌
-| unblock                             | ✅ | ❔ | ✅<sup>4</sup>
-| unregister                          | ✅ | ❔ | ❌
-| updateAccount                       | ✅ | ❔ | ❌
-| updateContact                       | ✅ | ❔ | ❔
-| >   setContactName                  | ✅ | ❔ | ✅
-| updateGroup                         | ✅ | ✅ | ✅
-| updateProfile                       | ✅ | ✅ | ✅
-| uploadStickerPack                   | ✅ | ❔ | ❌
-| verify                              | ✅ | ❔ | ❌
-| version                             | ✅ | ❔ | ✅
+| setPin                              | ✅ | ❌ | ❌
+| trust                               | ✅ | ❌ | ❌
+| unblock                             | ✅ | ❌ | ✅<sup>4</sup>
+| unregister                          | ✅ | ❌ | ❌
+| updateAccount                       | ✅ | ❌ | ❌
+| updateContact                       | ✅ | ❌ | ❔
+| >   setContactName                  | ✅ | ❌ | ✅
+| updateGroup                         | ✅ | ❌ | ✅
+| updateProfile                       | ✅ | ❌ | ✅
+| uploadStickerPack                   | ✅ | ❌ | ❌
+| verify                              | ✅ | ❌ | ❌
+| version                             | ✅ | ❌ | ✅
 
 # Signals
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |

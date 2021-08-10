@@ -6,15 +6,17 @@
 | daemon<sup>2</sup>                  | ✅ | ✅ | ✅
 | getUserStatus                       | ✅ | ✅ | ❔
 | joinGroup                           | ✅ | ❌ | ✅
-| link                                | ✅ | ❌ | ❌
+| link                                | ✅ | ❌ | ✅
 | listContacts                        | ✅ | ❌ | ❔
 | listDevices                         | ✅ | ❌ | ❔
 | listGroups                          | ✅ | ✅ | ✅
 | listIdentities                      | ✅ | ❌ | ❔
 | >    listNumbers                    | ✅ | ❌ | ✅
+| >    listAccounts                   | ✅ | ❌ | ✅
 | quitGroup                           | ✅ | ❌ | ✅
 | receive                             | ✅ | ✅ | ✅
 | register                            | ✅ | ❌ | ✅
+| >   registerWithCaptcha             | ❌ | ❌ | ✅
 | remoteDelete                        | ✅ | ❌ | ✅
 | >&nbsp;sendGroupRemoteDeleteMessage | ✅ | ❌ | ✅
 | >     sendRemoteDeleteMessage       | ✅ | ❌ | ✅
@@ -49,7 +51,8 @@
 | updateGroup                         | ✅ | ❌ | ✅
 | updateProfile                       | ✅ | ❌ | ✅
 | uploadStickerPack                   | ✅ | ❌ | ❌
-| verify                              | ✅ | ❌ | ❌
+| verify                              | ✅ | ❌ | ✅
+| >   verifyWithPin                   | ❌ | ❌ | ✅
 | version                             | ✅ | ❌ | ✅
 
 # Signals
@@ -83,6 +86,7 @@
 | getGroupMembers                    | ✅ | ✅ | ✅
 | getGroupName                       | ✅ | ✅ | ✅
 | getMessage                         | ✅ | ✅ | ✅
+| getObjectPath                      | ❌ | ❌ | ✅
 | getSender                          | ✅ | ✅ | ✅
 | getSource                          | ✅ | ✅ | ✅
 | getTimestamp                       | ✅ | ✅ | ✅
@@ -90,6 +94,7 @@
 | isGroupBlocked                     | ✅ | ✅ | ✅
 | isMember                           | ✅ | ✅ | ✅
 | isRegistered                       | ✅ | ✅ | ✅
+| isRemote                           | ❌ | ❌ | ✅
 
 # With Attachment Data<sup>5</sup>
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |

@@ -53,7 +53,7 @@
 
 # Signals
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |
-|---------|:-------------:|:--------:|:----:|
+|---------|:-------------:|:--------:|------|
 | CallMessageReceived                 | ❌ | ❌ | ❌
 | MessageReceived                     | ✅ | ✅ | ✅
 | > receive attachments               | ✅ | ❔ | ✅
@@ -64,7 +64,7 @@
 
 # TODO
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |
-|---------|:-------------:|:--------:|:----:|
+|---------|:-------------:|:--------:|------|
 | Call messages                       | ❌ | ❌ | ❌
 | Attachment progress listener        | ❌ | ❌ | ❌
 | Mentions                            | ❌ | ❌ | ❌
@@ -75,7 +75,7 @@
 
 # Utilities
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |
-|---------|:-------------:|:--------:|:----:|
+|---------|:-------------:|:--------:|------|
 | getAttachments                     | ✅ | ✅ | ✅
 | getContactName                     | ✅ | ✅ | ✅
 | getContactNumber                   | ✅ | ✅ | ✅
@@ -95,7 +95,7 @@
 
 # With Attachment Data<sup>5</sup>
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |
-|---------|:-------------:|:--------:|:----:|
+|---------|:-------------:|:--------:|------|
 | content                            | ✅ | ✅ | ✅
 | contentType                        | ✅ | ✅ | ✅<sup>1, 6</sup>
 | filename                           | ✅ | ✅ | ✅<sup>1</sup>

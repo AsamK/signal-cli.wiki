@@ -89,10 +89,10 @@
 | getSender                          | ✅ | ✅ | ✅
 | getSource                          | ✅ | ✅ | ✅
 | getTimestamp                       | ✅ | ✅ | ✅
-| isContactBlocked                   | ❌ | ❌ | ✅
-| isGroupBlocked                     | ❌ | ❌ | ✅
-| isMember                           | ❌ | ❌ | ✅
-| isRegistered                       | ❌ | ❌ | ✅
+| isContactBlocked                   | ✅ | ❌ | ✅
+| isGroupBlocked                     | ✅ | ❌ | ✅
+| isMember                           | ✅ | ✅ | ✅
+| isRegistered                       | ✅ | ❌ | ✅
 
 # With Attachment Data<sup>5</sup>
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |

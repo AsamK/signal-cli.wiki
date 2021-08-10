@@ -45,6 +45,7 @@
 | updateAccount                       | ✅ | ❌ | ❌
 | updateContact                       | ✅ | ❌ | ❔
 | >   setContactName                  | ✅ | ❌ | ✅
+| >   setExpirationTimer              | ✅ | ❌ | ❌
 | updateGroup                         | ✅ | ❌ | ✅
 | updateProfile                       | ✅ | ❌ | ✅
 | uploadStickerPack                   | ✅ | ❌ | ❌

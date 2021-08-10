@@ -123,5 +123,5 @@
 5. Attachment data is provided to output stream (if available from Signal servers) or accepted from input stream
 6. Provided indirectly by interpreting content file written to disk
 7. Obsolete (no longer part of Signal 
-8. `--output json` option is supported by CLI, or JSON input is supported by CLI
+8. `--output json` option is supported by CLI
 

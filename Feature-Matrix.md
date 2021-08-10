@@ -14,18 +14,6 @@
 | >    listNumbers                    | ✅ | ❌ | ✅
 | quitGroup                           | ✅ | ❌ | ✅
 | receive                             | ✅ | ✅ | ✅
-| >   timestamp                       | ✅ | ✅ | ❔
-| >   message                         | ✅ | ✅ | ❔
-| >   expiresInSeconds                | ✅ | ✅ | ❔
-| >   viewOnce                        | ✅ | ✅ | ❔
-| >   reaction                        | ✅ | ✅ | ❔
-| >   quote                           | ✅ | ✅ | ❔
-| >   mentions                        | ✅ | ✅ | ❔
-| >   attachments                     | ✅ | ✅ | ❔
-| >   sticker                         | ✅ | ✅ | ❔
-| >   remoteDelete                    | ✅ | ✅ | ❔
-| >   contacts                        | ✅ | ✅ | ❔
-| >   groupInfo                       | ✅ | ✅ | ❔
 | register                            | ✅ | ❌ | ✅
 | remoteDelete                        | ✅ | ❌ | ✅
 | >&nbsp;sendGroupRemoteDeleteMessage | ✅ | ❌ | ✅
@@ -124,6 +112,22 @@
 | listener                           | ❌ | ❌ | ❌
 | > cancelationSignal                | ❌ | ❌ | ❌
 | resumableUploadSpec                | ✅ | ❌ | ❌
+
+# With Message Data<sup>5</sup>
+| feature | plaintext CLI | json CLI<sup>8</sup> | dbus |
+|---------|:-------------:|:--------:|------|
+|    timestamp                       | ✅ | ✅ | ❔
+|    message                         | ✅ | ✅ | ❔
+|    expiresInSeconds                | ✅ | ✅ | ❔
+|    viewOnce                        | ✅ | ✅ | ❔
+|    reaction                        | ✅ | ✅ | ❔
+|    quote                           | ✅ | ✅ | ❔
+|    mentions                        | ✅ | ✅ | ❔
+|    attachments                     | ✅ | ✅ | ❔
+|    sticker                         | ✅ | ✅ | ❔
+|    remoteDelete                    | ✅ | ✅ | ❔
+|    contacts                        | ✅ | ✅ | ❔
+|    groupInfo                       | ✅ | ✅ | ❔
 
 # With Quote Data<sup>5</sup>
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |

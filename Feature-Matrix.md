@@ -52,7 +52,7 @@
 | updateProfile                       | ✅ | ❌ | ✅
 | uploadStickerPack                   | ✅ | ❌ | ❌
 | verify                              | ✅ | ❌ | ✅
-| >   verifyWithPin                   | ❌ | ❌ | ✅
+| >   verifyWithPin                   | ✅<sup>14</sup> | ❌ | ✅
 | version                             | ✅ | ❌ | ✅
 
 # Signals
@@ -157,3 +157,4 @@
 11. Attachments are written to disk, with remoteId sent over DBus
 12. Provided via the `--captcha` option
 13. Provided via the `isRegistered` command
+14. Provided via the `--pin` option

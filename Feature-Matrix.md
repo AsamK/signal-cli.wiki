@@ -43,9 +43,9 @@
 | unblock                             | ✅ | ❌ | ✅<sup>4</sup>
 | unregister                          | ✅ | ❌ | ❌
 | updateAccount                       | ✅ | ❌ | ❌
-| updateContact                       | ✅ | ❌ | ❔
+| updateContact                       | ✅ | ❌ | ✅<sup>1</sup>
 | >   setContactName                  | ✅ | ❌ | ✅
-| >   setExpirationTimer              | ✅ | ❌ | ❌
+| >   setExpirationTimer              | ✅ | ❌ | ✅<sup>1</sup>
 | updateGroup                         | ✅ | ❌ | ✅
 | updateProfile                       | ✅ | ❌ | ✅
 | uploadStickerPack                   | ✅ | ❌ | ❌

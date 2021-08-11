@@ -13,7 +13,6 @@
 | listDevices                         | ✅ | ❌ | ❔
 | listGroups                          | ✅ | ✅ | ✅
 | listIdentities                      | ✅ | ❌ | ❔
-| >    listAccounts                   | ✅ | ❌ | ✅
 | quitGroup                           | ✅ | ❌ | ✅
 | receive                             | ✅ | ✅ | ✅
 | register                            | ✅ | ❌ | ✅
@@ -95,6 +94,7 @@
 | isMember                           | ✅ | ✅ | ✅
 | isRegistered                       | ✅ | ✅ | ✅
 | isRemote                           | ❌ | ❌ | ✅
+| listAccounts                       | ❌ | ❌ | ✅
 
 # With Attachment Data<sup>5</sup>
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |

@@ -8,8 +8,8 @@
 | joinGroup                           | ✅ | ❌ | ✅
 | link                                | ✅ | ❌ | ✅
 | listContacts                        | ✅ | ❌ | ✅<sup>15</sup>
-| >    isContactBlocked               | ✅ | ✅ | ✅
-| >    listNumbers                    | ✅ | ❌ | ✅
+| >    isContactBlocked               | ❌ | ❌ | ✅
+| >    listNumbers                    | ❌ | ❌ | ✅
 | listDevices                         | ✅ | ❌ | ❔
 | listGroups                          | ✅ | ✅ | ✅
 | listIdentities                      | ✅ | ❌ | ❔

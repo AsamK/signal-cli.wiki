@@ -8,7 +8,7 @@
 | joinGroup                           | ✅ | ❌ | ✅
 | link                                | ✅ | ❌ | ✅
 | listContacts                        | ✅ | ❌ | ✅<sup>15</sup>
-| >    getContactName                 | ✅ | ✅ | ✅
+| >    getContactName                 | ❌ | ❌ | ✅
 | >    isContactBlocked               | ❌ | ❌ | ✅
 | >    listNumbers                    | ❌ | ❌ | ✅
 | listDevices                         | ✅ | ❌ | ❔

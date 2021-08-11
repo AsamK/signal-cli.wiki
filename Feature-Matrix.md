@@ -45,7 +45,7 @@
 | trust                               | ✅ | ❌ | ❌
 | unblock                             | ✅ | ❌ | ✅<sup>4</sup>
 | unregister                          | ✅ | ❌ | ❌
-| updateAccount                       | ✅ | ❌ | ❌
+| updateAccount                       | ❌ | ❌ | ✅<sup>1</sup>
 | updateContact                       | ✅ | ❌ | ✅<sup>10</sup>
 | >   setContactName                  | ✅ | ❌ | ✅
 | >   setExpirationTimer              | ✅ | ❌ | ✅<sup>1</sup>

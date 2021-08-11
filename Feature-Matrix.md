@@ -11,7 +11,7 @@
 | >    getContactName                 | ❌ | ❌ | ✅
 | >    isContactBlocked               | ❌ | ❌ | ✅
 | >    listNumbers                    | ❌ | ❌ | ✅
-| listDevices                         | ✅ | ❌ | ❔
+| listDevices                         | ✅ | ❌ | ✅<sup>1</sup>
 | listGroups                          | ✅ | ✅ | ✅
 | listIdentities                      | ✅ | ❌ | ❔
 | quitGroup                           | ✅ | ❌ | ✅

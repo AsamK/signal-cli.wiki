@@ -4,6 +4,7 @@
 | addDevice                           | ✅ | ❌ | ❌
 | block                               | ✅ | ❌ | ✅<sup>3</sup>
 | daemon<sup>2</sup>                  | ✅ | ✅ | ✅
+| getContactNumber                    | ❌ | ❌ | ✅
 | getObjectPath                       | ❌ | ❌ | ✅
 | getUserStatus                       | ✅ | ✅ | ✅<sup>1, 13</sup>
 | isMember                            | ❌ | ❌ | ✅
@@ -89,7 +90,6 @@
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |
 |---------|:-------------:|:--------:|------|
 | getAttachments                     | ✅ | ✅ | ✅
-| getContactNumber                   | ✅ | ✅ | ✅
 | getDestination                     | ✅ | ✅ | ✅
 | getGroupId                         | ✅ | ✅ | ✅
 | getMessage                         | ✅ | ✅ | ✅

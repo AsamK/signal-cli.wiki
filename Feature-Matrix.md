@@ -4,6 +4,7 @@
 | addDevice                           | ✅ | ❌ | ❌
 | block                               | ✅ | ❌ | ✅<sup>3</sup>
 | daemon<sup>2</sup>                  | ✅ | ✅ | ✅
+| getObjectPath                       | ❌ | ❌ | ✅
 | getUserStatus                       | ✅ | ✅ | ✅<sup>1, 13</sup>
 | isMember                            | ❌ | ❌ | ✅
 | joinGroup                           | ✅ | ❌ | ✅
@@ -91,7 +92,6 @@
 | getDestination                     | ✅ | ✅ | ✅
 | getGroupId                         | ✅ | ✅ | ✅
 | getMessage                         | ✅ | ✅ | ✅
-| getObjectPath                      | ❌ | ❌ | ✅
 | getSender                          | ✅ | ✅ | ✅
 | getSource                          | ✅ | ✅ | ✅
 | getTimestamp                       | ✅ | ✅ | ✅

@@ -31,6 +31,7 @@
 | >&nbsp;sendGroupRemoteDeleteMessage | ✅ | ❌ | ✅
 | >     sendRemoteDeleteMessage       | ✅ | ❌ | ✅
 | removeDevice                        | ✅ | ❌ | ❌
+| removeGroupAvatar                   | ❌ | ❌ | ❌
 | removePin                           | ✅ | ❌ | ❌
 | send                                | ✅ | ❌ | ✅
 | >   sendEndSessionMessage           | ✅ | ❌ | ✅
@@ -81,6 +82,7 @@
 # TODO
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |
 |---------|:-------------:|:--------:|------|
+| removeGroupAvatar                   | ❌ | ❌ | ❌
 | Call messages                       | ❌ | ❌ | ❌
 | Attachment progress listener        | ❌ | ❌ | ❌
 | Payment Notifications               | ❌ | ❌ | ❌

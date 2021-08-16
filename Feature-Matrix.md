@@ -1,7 +1,7 @@
 # Commands
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |
 |---------|:-------------:|:--------:|------|
-| addDevice                           | ✅ | ❌ | ❌
+| addDevice                           | ❌ | ❌ | ✅<sup>1</sup>
 | block                               | ✅ | ❌ | ✅<sup>3</sup>
 | daemon<sup>2</sup>                  | ✅ | ✅ | ✅
 | getContactNumber                    | ❌ | ❌ | ✅

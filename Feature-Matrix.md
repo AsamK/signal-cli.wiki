@@ -1,7 +1,7 @@
 # Commands
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |
 |---------|:-------------:|:--------:|------|
-| addDevice                           | ❌ | ❌ | ✅<sup>1</sup>
+| addDevice                           | ✅ | ❌ | ✅<sup>1</sup>
 | block                               | ✅ | ❌ | ✅<sup>3</sup>
 | daemon<sup>2</sup>                  | ✅ | ✅ | ✅
 | getContactNumber                    | ❌ | ❌ | ✅
@@ -10,13 +10,14 @@
 | isMember                            | ❌ | ❌ | ✅
 | isRegistered                        | ❌ | ❌ | ✅<sup>1</sup>
 | joinGroup                           | ✅ | ❌ | ✅
+| jsonRpc                             | ✅ | ✅ | NA
 | link                                | ✅ | ❌ | ✅<sup>18</sup>
 | listContacts                        | ✅ | ❌ | ✅<sup>15</sup>
 | >    getContactName                 | ❌ | ❌ | ✅
 | >    isContactBlocked               | ❌ | ❌ | ✅
 | >    listNumbers                    | ❌ | ❌ | ✅
 | listDevices                         | ✅ | ❌ | ✅<sup>1</sup>
-| listGroups                          | ❌ | ❌ | ✅<sup>19</sup>
+| listGroups                          | ✅ | ❌ | ✅<sup>19</sup>
 | >    getGroupIds                    | ❌ | ❌ | ✅
 | >    getGroupMembers                | ❌ | ❌ | ✅
 | >    getGroupName                   | ❌ | ❌ | ✅
@@ -56,7 +57,7 @@
 | trust                               | ✅ | ❌ | ❌
 | unblock                             | ✅ | ❌ | ✅<sup>4</sup>
 | unregister                          | ✅ | ❌ | ✅<sup>1, 21</sup>
-| updateAccount                       | ❌ | ❌ | ✅<sup>1</sup>
+| updateAccount                       | ✅ | ❌ | ✅<sup>1</sup>
 | updateContact                       | ✅ | ❌ | ✅<sup>10</sup>
 | >   setContactName                  | ✅ | ❌ | ✅
 | >   setExpirationTimer              | ✅ | ❌ | ✅<sup>1</sup>

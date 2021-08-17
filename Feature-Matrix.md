@@ -151,7 +151,7 @@
 4. Implemented indirectly: `setContactBlocked=false` or `setGroupBlocked=false`
 5. Data is provided to output stream (if available from Signal servers) or accepted from input stream
 6. Provided indirectly by interpreting content file written to disk
-7. Obsolete (no longer part of Signal 
+7. Obsolete (no longer part of Signal API)
 8. `--output json` option is supported by CLI
 9. A thumbnail has the data of an attachment, but is also part of a quoted attachment
 10. updateContact is implemented indirectly through two subcommands: `setContactName` and `setExpirationTimer`

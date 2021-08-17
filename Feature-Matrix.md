@@ -47,7 +47,7 @@
 | >   preview                         | ❌ | ❌ | ❌
 | >   sticker                         | ❌ | ❌ | ❌
 | >   viewOnce                        | ❌ | ❌ | ❌
-| sendContacts                        | ✅ | ❌ | ❌
+| sendContacts                        | ✅ | ❌ | ❌<sup>24</sup>
 | sendReaction                        | ✅ | ❌ | ✅
 | >  sendMessageReaction              | ✅ | ❌ | ✅
 | >  sendGroupMessageReaction         | ✅ | ❌ | ✅
@@ -169,3 +169,4 @@
 21. Kills daemon upon successful unregister command
 22. NA = Not Applicable
 23. Only works if a secondary device is running the daemon.
+24. Only works if a primary device is running the daemon.

@@ -154,7 +154,7 @@
 7. Obsolete (no longer part of Signal API)
 8. `--output json` option is supported by CLI
 9. A thumbnail has the data of an attachment, but is also part of a quoted attachment
-10. updateContact is implemented indirectly through two subcommands: `setContactName` and `setExpirationTimer`
+10. `updateContact` is implemented indirectly through two subcommands: `setContactName` and `setExpirationTimer`
 11. Attachments are written to disk, with remoteId sent over DBus
 12. Provided via the `--captcha` option
 13. Provided via the `isRegistered` command

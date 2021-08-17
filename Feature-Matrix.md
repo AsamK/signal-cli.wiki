@@ -47,7 +47,7 @@
 | >   preview                         | ❌ | ❌ | ❌
 | >   sticker                         | ❌ | ❌ | ❌
 | >   viewOnce                        | ❌ | ❌ | ❌
-| sendContacts                        | ✅ | ❌ | ❌<sup>24</sup>
+| sendContacts                        | ✅ | ❌ | ✅
 | sendReaction                        | ✅ | ❌ | ✅
 | >  sendMessageReaction              | ✅ | ❌ | ✅
 | >  sendGroupMessageReaction         | ✅ | ❌ | ✅

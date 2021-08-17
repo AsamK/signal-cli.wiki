@@ -51,7 +51,7 @@
 | sendReaction                        | ✅ | ❌ | ✅
 | >  sendMessageReaction              | ✅ | ❌ | ✅
 | >  sendGroupMessageReaction         | ✅ | ❌ | ✅
-| sendSyncRequest                     | ✅ | ❌ | ❌
+| sendSyncRequest                     | ✅ | ❌ | ✅<sup>1, 23</sup>
 | sendTyping                          | ✅ | ❌ | ✅<sup>1</sup>
 | setPin                              | ✅ | ❌ | ✅<sup>1</sup>
 | trust                               | ✅ | ❌ | ❌
@@ -168,3 +168,4 @@
 20. Send the name of a zero-length file to delete the group avatar
 21. Kills daemon upon successful unregister command
 22. NA = Not Applicable
+23. Only works if a secondary device is running the daemon.

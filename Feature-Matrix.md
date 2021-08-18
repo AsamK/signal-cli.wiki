@@ -54,7 +54,7 @@
 | sendSyncRequest                     | ✅ | ❌ | ✅<sup>1, 23</sup>
 | sendTyping                          | ✅ | ❌ | ✅<sup>1</sup>
 | setPin                              | ✅ | ❌ | ✅<sup>1</sup>
-| trust                               | ✅ | ❌ | ❌
+| trust                               | ✅ | ❌ | ✅<sup>1, 25</sup>
 | unblock                             | ✅ | ❌ | ✅<sup>4</sup>
 | unregister                          | ✅ | ❌ | ✅<sup>1, 21</sup>
 | updateAccount                       | ✅ | ❌ | ✅<sup>1</sup>
@@ -170,3 +170,4 @@
 22. NA = Not Applicable
 23. Only works if a secondary device is running the daemon.
 24. Only works if a primary device is running the daemon.
+25. Does not implement the `-a, --trust-all-known-keys` option

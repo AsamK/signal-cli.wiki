@@ -18,13 +18,13 @@
 | >    listNumbers                    | ❌ | ❌ | ✅
 | listDevices                         | ✅ | ❌ | ✅<sup>1</sup>
 | listGroups                          | ✅ | ❌ | ✅<sup>19</sup>
-| >    getGroupAdminMembers                | ✅<sup>26</sup> | ❌ | ❌
+| >    getGroupAdminMembers           | ✅<sup>26</sup> | ❌ | ✅<sup>1</sup>
 | >    getGroupIds                    | ✅<sup>26</sup> | ❌ | ✅
-| >    getGroupInviteLink             | ✅<sup>26</sup> | ❌ | ❌
+| >    getGroupInviteUri              | ✅<sup>26</sup> | ❌ | ✅<sup>1</sup>
 | >    getGroupMembers                | ✅<sup>26</sup> | ❌ | ✅
 | >    getGroupName                   | ✅<sup>26</sup> | ❌ | ✅
-| >    getGroupPendingMembers              | ✅<sup>26</sup> | ❌ | ❌
-| >    getGroupRequestingMembers           | ✅<sup>26</sup> | ❌ | ❌
+| >    getGroupPendingMembers         | ✅<sup>26</sup> | ❌ | ✅<sup>1</sup>
+| >    getGroupRequestingMembers      | ✅<sup>26</sup> | ❌ | ✅<sup>1</sup>
 | >    isGroupBlocked                 | ✅<sup>26</sup> | ❌ | ✅
 | listIdentities                      | ✅ | ❌ | ✅<sup>1, 16</sup>
 | >    listIdentity                   | ✅<sup>17</sup> | ❌ | ✅<sup>1</sup>

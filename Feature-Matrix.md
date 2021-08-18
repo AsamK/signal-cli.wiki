@@ -169,14 +169,14 @@
 17. Provided via the `--number` option
 18. Uses `org.asamk.SignalControl` as well as `org.asamk.Signal` 
 19. Provided indirectly by `getGroupIds` and a series of calls to 
-  > getGroupAdminMembers 	
+`  > getGroupAdminMembers 	
   > getGroupIds 
   > getGroupInviteUri 
   > getGroupMembers 	
   > getGroupName 	
   > getGroupPendingMembers 
   > getGroupRequestingMembers
-  > isGroupBlocked 
+  > isGroupBlocked `
 20. Send the name of a zero-length file to delete the group avatar
 21. Kills daemon upon successful unregister command
 22. NA = Not Applicable

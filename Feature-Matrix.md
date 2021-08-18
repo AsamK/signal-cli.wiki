@@ -175,4 +175,4 @@
 23. Only works if a secondary device is running the daemon.
 24. Only works if a primary device is running the daemon.
 25. Does not implement the `-a, --trust-all-known-keys` option
-26. Provided as part of the `-d, --detailed` or `--output=json` options.
+26. Provided as part of the subcommand's `-d, --detailed` option or signal-cli's `--output=json` option.

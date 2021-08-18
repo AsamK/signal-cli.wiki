@@ -18,10 +18,10 @@
 | >    listNumbers                    | ❌ | ❌ | ✅
 | listDevices                         | ✅ | ❌ | ✅<sup>1</sup>
 | listGroups                          | ✅ | ❌ | ✅<sup>19</sup>
-| >    getGroupIds                    | ❌ | ❌ | ✅
-| >    getGroupMembers                | ❌ | ❌ | ✅
-| >    getGroupName                   | ❌ | ❌ | ✅
-| >    isGroupBlocked                 | ❌ | ❌ | ✅
+| >    getGroupIds                    | ✅<sup>26</sup> | ❌ | ✅
+| >    getGroupMembers                | ✅<sup>26</sup> | ❌ | ✅
+| >    getGroupName                   | ✅<sup>26</sup> | ❌ | ✅
+| >    isGroupBlocked                 | ✅<sup>26</sup> | ❌ | ✅
 | listIdentities                      | ✅ | ❌ | ✅<sup>1, 16</sup>
 | >    listIdentity                   | ✅<sup>17</sup> | ❌ | ✅<sup>1</sup>
 | quitGroup                           | ✅ | ❌ | ✅
@@ -171,3 +171,4 @@
 23. Only works if a secondary device is running the daemon.
 24. Only works if a primary device is running the daemon.
 25. Does not implement the `-a, --trust-all-known-keys` option
+26. Provided as part of the `-d, --detailed` or `--output=json` options.

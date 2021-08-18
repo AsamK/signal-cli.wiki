@@ -63,7 +63,7 @@
 | >   setExpirationTimer              | ✅ | ❌ | ✅<sup>1</sup>
 | updateGroup                         | ✅ | ❌ | ✅<sup>20</sup>
 | updateProfile                       | ✅ | ❌ | ✅
-| uploadStickerPack                   | ✅ | ❌ | ❌
+| uploadStickerPack                   | ✅ | ❌ | ✅<sup>1</sup>
 | verify                              | ✅ | ❌ | ✅<sup>18</sup>
 | >   verifyWithPin                   | ✅<sup>14</sup> | ❌ | ✅<sup>18</sup>
 | version                             | ✅ | ❌ | ✅

@@ -4,7 +4,6 @@
 | addDevice                           | ✅ | ✅ | ✅<sup>1</sup>
 | block                               | ✅ | ✅ | ✅<sup>3</sup>
 | daemon<sup>2</sup>                  | ✅ | NA<sup>22, 28</sup> | ✅
-| getContactNumber                    | ❌ | ❌ | ✅
 | getObjectPath                       | NA<sup>22</sup> | NA<sup>22</sup> | ✅
 | getUserStatus                       | ✅ | ✅ | ✅<sup>1, 13</sup>
 | isMember                            | ❌ | ❌ | ✅
@@ -13,9 +12,10 @@
 | jsonRpc                             | ✅ | ✅ | NA<sup>22</sup>
 | link                                | ✅ | ❌ | ✅<sup>18</sup>
 | listContacts                        | ✅ | ❌ | ✅<sup>15</sup>
-| >    getContactName                 | ❌ | ❌ | ✅
-| >    isContactBlocked               | ❌ | ❌ | ✅
-| >    listNumbers                    | ❌ | ❌ | ✅
+| >    getContactName                 | ✅ | ❌ | ✅
+| >    getContactNumber               | ✅ | ❌ | ✅
+| >    isContactBlocked               | ✅ | ❌ | ✅
+| >    listNumbers                    | ✅ | ❌ | ✅
 | listDevices                         | ✅ | ❌ | ✅<sup>1</sup>
 | listGroups                          | ✅ | ✅ | ✅<sup>19</sup>
 | >    getGroupAdminMembers           | ✅<sup>26</sup> | ✅<sup>26</sup> | ✅<sup>1</sup>
@@ -70,7 +70,7 @@
 | uploadStickerPack                   | ✅ | ❌ | ✅<sup>1</sup>
 | verify                              | ✅ | ❌ | ✅<sup>18</sup>
 | >   verifyWithPin                   | ✅<sup>14</sup> | ❌ | ✅<sup>18</sup>
-| version                             | ✅ | ❌ | ✅
+| version                             | ✅ | ✅ | ✅
 
 # Signals
 | feature | daemon |  dbus |

@@ -6,6 +6,7 @@
 | daemon<sup>2</sup>                  | ✅ | NA<sup>22, 28</sup> | ✅
 | getObjectPath                       | NA<sup>22</sup> | NA<sup>22</sup> | ✅
 | getUserStatus                       | ✅ | ✅ | ✅<sup>1, 13</sup>
+| isAdmin                             | ❌ | ❌ | ✅<sup>1</sup>
 | isMember                            | ❌ | ❌ | ✅
 | isRegistered                        | ❌ | ❌ | ✅<sup>1</sup>
 | joinGroup                           | ✅ | ✅ | ✅

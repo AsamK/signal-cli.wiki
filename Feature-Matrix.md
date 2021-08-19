@@ -5,7 +5,7 @@
 | block                               | ✅ | ❌ | ✅<sup>3</sup>
 | daemon<sup>2</sup>                  | ✅ | ✅ | ✅
 | getContactNumber                    | ❌ | ❌ | ✅
-| getObjectPath                       | ❌ | ❌ | ✅
+| getObjectPath                       | NA<sup>22</sup> | NA<sup>22</sup> | ✅
 | getUserStatus                       | ✅ | ✅ | ✅<sup>1, 13</sup>
 | isMember                            | ❌ | ❌ | ✅
 | isRegistered                        | ❌ | ❌ | ✅<sup>1</sup>

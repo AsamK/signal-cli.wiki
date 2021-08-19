@@ -22,7 +22,7 @@ From the command line:
 You should receive the same response that the `nc` command provides.
 
 
-## Some example requests
+### Some example requests
 
 ENTRY: `{"jsonrpc":"2.0","method":"listGroups","id":"5"}`  
 REPLY: `{"jsonrpc":"2.0","result":[...],"id":"5"}`  

@@ -27,7 +27,7 @@ You should receive the same response that the `nc` command provides.
 
 ### Converting options to camelCase
 
-Several options in the command line interface contain embedded hyphens. You may send them as-is (all lowercase, with hyphens), or convert them to camelCase (in which each letter after a hyphen is capitalized and then all the hyphens are removed). 
+Several options in the command line interface contain embedded hyphens. You may send them as-is (all lowercase, with hyphens), or convert them to camelCase (in which the letter after every hyphen is capitalized and then all the hyphens are removed). 
 
 ### Some example requests
 

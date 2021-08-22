@@ -96,6 +96,7 @@
 | feature | plaintext CLI | json CLI<sup>8</sup> | dbus |
 |---------|:-------------:|:--------:|------|
 | getAttachments                     | ✅ | ✅ | ✅
+| getDataPath                        | ❌ | ❌ | ✅<sup>1</sup>
 | getDestination                     | ✅ | ✅ | ✅
 | getGroupId                         | ✅ | ✅ | ✅
 | getMessage                         | ✅ | ✅ | ✅

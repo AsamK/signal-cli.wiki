@@ -182,7 +182,7 @@
   `> getGroupRequestingMembers`
   `> isGroupBlocked `
 20. Send the name of a zero-length file to delete the group avatar
-21. Kills daemon upon successful unregister command
+21. Does an `unlisten` upon successful `unregister` command
 22. NA = Not Applicable
 23. Only works if a secondary device is running the daemon.
 24. Only works if a primary device is running the daemon.

@@ -19,7 +19,10 @@ brew install dbus
 brew services start dbus
 ```
 
-Then RESTART YOUR MACHINE (I dont know why this is needed, but it is needed for the above commands to work)
+The environment variable DBUS_LAUNCHD_SESSION_BUS_SOCKET needs to be set. If it has not been, you will see error messages similar to
+those in the Troubleshooting section below. If that happens, issue this command:
+
+```export DBUS_LAUNCHD_SESSION_BUS_SOCKET=$(launchctl getenv DBUS_LAUNCHD_SESSION_BUS_SOCKET)```
 
 ### System bus
 
@@ -125,3 +128,7 @@ exit 0;
 		...
 
 Environment variable `DBUS_SESSION_BUS_ADDRESS` needs to be set. See [#394](https://github.com/AsamK/signal-cli/issues/394) and links to other issues in it.
+
+Under Mac OSX, the environment variable `DBUS_LAUNCHD_SESSION_BUS_SOCKET` needs to be set (see above). This can be done by issuing the command
+
+```export DBUS_LAUNCHD_SESSION_BUS_SOCKET=$(launchctl getenv DBUS_LAUNCHD_SESSION_BUS_SOCKET)```

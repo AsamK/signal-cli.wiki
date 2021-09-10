@@ -12,7 +12,7 @@ signal-cli can run in daemon mode and provides an experimental dbus interface.
 
 ### MacOS
 
-==== MacOS and signal-cli
+#### MacOS and signal-cli
 
 MacOS users can run the following commands if needed:
 
@@ -41,7 +41,7 @@ export DBUS_LAUNCHD_SESSION_BUS_SOCKET=$(launchctl getenv DBUS_LAUNCHD_SESSION_B
 
 Note that this will work only from a normal Macintosh desktop session.
 
-==== MacOS and dbus-send
+#### MacOS and dbus-send
 
 In order for `dbus-send` to work correctly, it needs to either be started from a terminal within a normal Mac desktop session, or it needs to have the environment variable `DBUS_SESSION_BUS_ADDRESS` set correctly.
 

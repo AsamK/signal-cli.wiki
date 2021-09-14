@@ -53,12 +53,13 @@
 | >   preview                         | ❌ | ❌ | ❌
 | >   sticker                         | ❌ | ❌ | ❌
 | >   viewOnce                        | ❌ | ❌ | ❌
+| sendReadReceipt                     | ✅ | ✅ | ✅
 | sendContacts                        | ✅ | ✅ | ✅
 | sendReaction                        | ✅ | ✅ | ✅
 | >  sendMessageReaction              | ✅ | ✅ | ✅
 | >  sendGroupMessageReaction         | ✅ | ✅ | ✅
 | sendSyncRequest                     | ✅ | ✅ | ✅<sup>1, 23</sup>
-| sendTyping                          | ✅ | ✅ | ✅<sup>1</sup>
+| sendTyping                          | ✅ | ✅ | ✅
 | setPin                              | ✅ | ✅ | ✅<sup>1</sup>
 | trust                               | ✅ | ✅ | ✅<sup>1, 25</sup>
 | unblock                             | ✅ | ✅ | ✅<sup>4</sup>

@@ -10,14 +10,14 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
   https://github.com/meribold/signal-cli.bash  (with message notification)  
   https://github.com/TopView/signal-say  (without message notification)  
   https://gist.github.com/n8fr8/9a4b693a6985ba97d5ce4632143f8994 (Simple batch sending script)  
-  https://github.com/camwebb/signal-cli-wrapper (Script for easier use of signal-cli)
+  https://github.com/camwebb/signal-cli-wrapper (Script for easier use of signal-cli)   
   https://github.com/xyz-nobody/signal-cli-tools-script (An automatic answering chatbot with forwarding of the initial message to a new number)
 
 * Python scripts:
 
   https://github.com/mh-g/python-signal-cli (with message notifications)  
   https://github.com/pippcat/signalbot/ (to forward signal messages via mail or SMS)   
-  https://github.com/johnfreed/signalmail/ (to forward signal messages via mail)
+  https://github.com/johnfreed/signalmail/ (to forward signal messages via mail)   
   https://github.com/woifes/mqtt-signal-cli-gateway (send signal messages to mqtt and vice versa) 
 
 * Simple integration with Check_MK / OMD

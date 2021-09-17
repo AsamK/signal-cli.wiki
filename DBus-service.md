@@ -75,7 +75,7 @@ If you have determined that dbus is not running, you can choose your own address
 mkdir -p $HOME/Library/Caches/dbus
 chmod 0700 $HOME/Library/Caches/dbus
 DBUS_LAUNCHD_SESSION_BUS_SOCKET=$HOME/Library/Caches/dbus/bus
-/usr/local/Cellar/dbus/1.12.20/bin/dbus-daemon --nofork --session --address=$DBUS_LAUNCHD_SESSION_BUS_SOCKET
+/usr/local/Cellar/dbus/1.12.20/bin/dbus-daemon --nofork --session --address=unix:path=$DBUS_LAUNCHD_SESSION_BUS_SOCKET
 ```
 
 #### MacOS and dbus-send

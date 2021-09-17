@@ -18,7 +18,8 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
 
   https://github.com/mh-g/python-signal-cli (with message notifications)  
   https://github.com/pippcat/signalbot/ (to forward signal messages via mail or SMS)   
-  https://github.com/johnfreed/signalmail/ (to forward signal messages via mail)  
+  https://github.com/johnfreed/signalmail/ (to forward signal messages via mail)
+  https://github.com/woifes/mqtt-signal-cli-gateway (send signal messages to mqtt and vice versa) 
 
 * Simple integration with Check_MK / OMD
 

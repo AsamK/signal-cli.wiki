@@ -42,12 +42,9 @@
 | send                                | ✅ | ✅ | ✅
 | >   sendEndSessionMessage           | ✅ | ✅ | ✅
 | >   sendMessage                     | ✅ | ✅ | ✅
-| >   sendMessageV2                   | ❌ | ❌ | ✅<sup>1</sup>
 | >   send URL as attachment          | ❌ | ❌ | ✅<sup>1</sup>
 | >   sendGroupMessage                | ✅ | ✅ | ✅
-| >   sendGroupMessageV2              | ❌ | ❌ | ✅<sup>1</sup>
 | >   sendNoteToSelfMessage           | ✅ | ✅ | ✅
-| >   sendNoteToSelfMessageV2         | ❌ | ❌ | ✅<sup>1</sup>
 | >   groupCallUpdate                 | ❌ | ❌ | ❌
 | >   payment                         | ❌ | ❌ | ❌
 | >   preview                         | ❌ | ❌ | ❌

@@ -1,3 +1,7 @@
+signal-cli supports linking additional devices to your primary device. However, according to the [Signal Documentation](https://github.com/AsamK/signal-cli/wiki/Linking-other-devices-(Provisioning)) "Multiple mobile devices and Android tablets are not currently supported." So you may be limited to a certain number of linked devices. If you exceed that limit, you may get an "Authorization failed" error when trying to link additional ones.
+
+
+
 * Connect to another device
 
       signal-cli link -n "optional device name"

@@ -16,6 +16,9 @@ https://github.com/exquo/signal-libs-build/
 
 It is planned to eventually include them in this repository's releases ([#677](https://github.com/AsamK/signal-cli/issues/677)).
 
+### Official
+Starting with libsignal-client `v0.10.0` the Linux, MacOS and Windows builds of libsignal-client are available in the upstream [releases](https://github.com/signalapp/libsignal-client/releases/).
+
 
 ## Manual build
 

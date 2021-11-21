@@ -39,6 +39,11 @@ Every signal-cli release requires a specific version of libsignal-client. The ve
 
 	signal-cli-0.9.2/lib/signal-client-java-0.9.7.jar
 
+This is the file path if you have downloaded a signal-cli release. If you have built signal-cli from source, the path will be
+
+	signal-cli/build/install/signal-cli/lib/signal-client-java-0.9.7.jar
+	
+
 So the required libsignal-client version is `0.9.7`.
 
 

@@ -7,6 +7,8 @@ signal-cli provides a [JSON-RPC](https://www.jsonrpc.org/specification) based AP
 
   `signal-cli -u _USERNAME_ daemon --socket` or for multi-account mode `signal-cli daemon --socket`
 
+See also the corresponding [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cli-jsonrpc.5.adoc)
+
 ## Basic usage
 
 

@@ -19,7 +19,8 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
   https://github.com/pippcat/signalbot/ (to forward signal messages via mail or SMS)   
   https://github.com/johnfreed/signalmail/ (to forward signal messages via mail)   
   https://github.com/woifes/mqtt-signal-cli-gateway (send signal messages to mqtt and vice versa)   
-  https://github.com/yjeanrenaud/signal-cli-bot (a simple chatbot framework to build a signal (news) channel) 
+  https://github.com/yjeanrenaud/signal-cli-bot (a simple chatbot framework to build a signal (news) channel)   
+  https://github.com/yjeanrenaud/signal-cli-newschannel (send updates of an RSS feed via signal as a signal (news) channel. It depends on [signal-cli-bot](https://github.com/yjeanrenaud/signal-cli-bot))
 
 * Simple integration with Check_MK / OMD
 

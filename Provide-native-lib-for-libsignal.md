@@ -11,7 +11,7 @@ Note: prior to libsignal-client `v0.10.0` (i.e. prior to and including signal-cl
 
 ## Pre-built
 
-Builds for some i686 and ARM platforms are available in
+Builds for some additional platforms are available in
 
 https://github.com/exquo/signal-libs-build/
 

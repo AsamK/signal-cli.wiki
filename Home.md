@@ -23,6 +23,10 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
   https://github.com/yjeanrenaud/signal-cli-bot (a simple chatbot framework to build a signal (news) channel)  
   https://github.com/yjeanrenaud/signal-cli-newschannel (send updates of an RSS feed via signal as a signal (news) channel. It depends on [signal-cli-bot](https://github.com/yjeanrenaud/signal-cli-bot))
 
+* Dockerized Signal Messenger REST API
+
+  https://github.com/bbernhard/signal-cli-rest-api
+
 * Simple integration with Check_MK / OMD
 
   https://github.com/mh-g/check-mk_signal-cli
@@ -42,10 +46,6 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
 * A PHP client for Signal
 
   https://github.com/merlinthemagic/MTM-Signal
-
-* Weechat plugin
-
-  https://github.com/thefinn93/signal-weechat
 
 
 ### Terminal / TUI clients

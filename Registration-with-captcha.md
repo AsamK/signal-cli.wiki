@@ -42,7 +42,7 @@ To get a complete captcha token, prepend `signal-recaptcha-v2.6LfBXs0bAAAAAAjkDy
 
 See [#701](https://github.com/AsamK/signal-cli/issues/701) or [#724](https://github.com/AsamK/signal-cli/issues/724) for some suggestions.
 
-### No official app installed - Brave
+### If you already have the official desktop app installed - Brave
 * Go to: https://signalcaptchas.org/registration/generate.html press F12
 * Click on the "Network Tab"
 * Within the Network tab, sort on tab: "Name".

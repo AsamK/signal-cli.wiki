@@ -23,9 +23,10 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
   https://github.com/yjeanrenaud/signal-cli-bot (a simple chatbot framework to build a signal (news) channel)  
   https://github.com/yjeanrenaud/signal-cli-newschannel (send updates of an RSS feed via signal as a signal (news) channel. It depends on [signal-cli-bot](https://github.com/yjeanrenaud/signal-cli-bot))
 
-* Dockerized Signal Messenger REST API
+* Docker images:
 
-  https://github.com/bbernhard/signal-cli-rest-api
+  https://github.com/bbernhard/signal-cli-rest-api (REST API)  
+  https://github.com/git-developer/signal-mqtt (MQTT gateway)
 
 * Simple integration with Check_MK / OMD
 

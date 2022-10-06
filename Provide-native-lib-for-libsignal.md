@@ -8,8 +8,8 @@ signal-cli releases include the pre-compiled binaries for x86_64 Linux (with a r
 
 Builds for some additional platforms are available in
 
-https://github.com/exquo/signal-libs-build/
-
+* https://github.com/exquo/signal-libs-build/
+* https://gitlab.com/packaging/libsignal-client/
 
 ## Manual build
 

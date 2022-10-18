@@ -27,6 +27,7 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
 
   https://github.com/bbernhard/signal-cli-rest-api (REST API)  
   https://github.com/git-developer/signal-mqtt (MQTT gateway)
+  https://github.com/dtaylor7/signal-cli-lambda-layer (Lambda Layer)
 
 * Simple integration with Check_MK / OMD
 

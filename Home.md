@@ -22,6 +22,7 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
   https://gitlab.com/morph027/signal-cli-dbus-gateway (send signal messages via REST api)  
   https://github.com/yjeanrenaud/signal-cli-bot (a simple chatbot framework to build a signal (news) channel)  
   https://github.com/yjeanrenaud/signal-cli-newschannel (send updates of an RSS feed via signal as a signal (news) channel. It depends on [signal-cli-bot](https://github.com/yjeanrenaud/signal-cli-bot))
+  https://github.com/digitalbodhi/sigmsg (simple implementation to send and receive messages using the docker image in json mode)
 
 * Docker images:
 

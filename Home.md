@@ -47,7 +47,7 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
 * A PHP client for Signal
 
     * https://github.com/merlinthemagic/MTM-Signal
-
+    * https://github.com/Tsjippy/php-signal/
 
 ### Terminal / TUI clients
 

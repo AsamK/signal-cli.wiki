@@ -49,6 +49,10 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
     * https://github.com/merlinthemagic/MTM-Signal
     * https://github.com/Tsjippy/php-signal/
 
+* Python libraries:
+
+    * gitlab.com/morph027/pysignalclijsonrpc (JSON-RPC over HTTP client)
+
 ### Terminal / TUI clients
 
 * A simple terminal user interface for Signal

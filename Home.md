@@ -60,6 +60,9 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
 
     * gitlab.com/morph027/pysignalclijsonrpc (JSON-RPC over HTTP client)
 
+* Other uses:
+    * https://github.com/christofferlind/nifi-signal-messenger ([NiFi](https://nifi.apache.org/) integration with signal-cli)
+
 ### Terminal / TUI clients
 
 * A simple terminal user interface for Signal

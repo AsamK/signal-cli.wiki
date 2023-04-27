@@ -17,7 +17,7 @@ Signal allows to link additional devices to your primary device. A "primary" pro
 
   or for newer versions on android:
 
-       signal-cli link -n "optional device name" | xargs -L 1 qrencode -o /tmp/qrcode.png --level=H -v 10 & while [ ! -f /tmp/qrcode.png ]; do sleep 1; done; xdg-open /tmp/qrcode.png`
+       signal-cli link -n "optional device name" | xargs -L 1 qrencode -o /tmp/qrcode.png --level=H -v 10 & while [ ! -f /tmp/qrcode.png ]; do sleep 1; done; xdg-open /tmp/qrcode.png
 	
   Do not kill the `signal-cli link …` process until linking is finished; the process will exit when it's done. 
 	 

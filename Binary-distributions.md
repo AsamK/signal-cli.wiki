@@ -9,7 +9,7 @@ In addition to the binary x86_64 builds for Linux/Windows/macOS on the [releases
 https://aur.archlinux.org/packages/signal-cli/
 
 ### Debian
-https://packaging.gitlab.io/signal-cli/installation/standalone/
+https://packaging.gitlab.io/signal-cli/installation/standalone/  
 https://gitlab.com/julianfairfax/package-repo (also supports ARM devices)
 
 ### FreeBSD port

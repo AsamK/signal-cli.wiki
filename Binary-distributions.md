@@ -10,6 +10,7 @@ https://aur.archlinux.org/packages/signal-cli/
 
 ### Debian
 https://packaging.gitlab.io/signal-cli/installation/standalone/
+https://gitlab.com/julianfairfax/package-repo (also supports ARM devices)
 
 ### FreeBSD port
 https://www.freshports.org/net-im/signal-cli

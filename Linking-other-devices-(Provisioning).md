@@ -5,7 +5,7 @@ Signal allows to link additional devices to your primary device. A "primary" pro
 
       signal-cli link -n "optional device name"
         
-  This shows a `tsdevice:/…` link (or `sgnl://linkdevice…` in more recent versions); if you want to connect to another signal-cli instance, you can just use this link (see below for details). If you want to link to an Android device, create a QR code with the link (e.g. with [qrencode](https://fukuchi.org/works/qrencode/)) and scan that in the Signal Android app.
+  This shows a `sgnl://linkdevice…` link (or `tsdevice:/…` in earlier versions); if you want to connect to another signal-cli instance, you can just use this link (see below for details). If you want to link to an mobile device, create a QR code with the link (e.g. with [qrencode](https://fukuchi.org/works/qrencode/)) and scan that in the Signal app.
 
   To request a link and display the resulting QR code image in a single command on linux:
          

@@ -10,6 +10,7 @@ Builds for some additional platforms are available in
 
 * https://github.com/exquo/signal-libs-build/
 * https://gitlab.com/packaging/libsignal-client/
+* https://media.projektzentrisch.de/temp/signal-cli/ _(Linux: arm64/aarch64, amd64/x86_64, riscv64; artefacts require `glibc` 2.28 or newer)_
 
 ## Manual build
 

@@ -21,3 +21,6 @@ https://www.freshports.org/net-im/signal-cli
 
 ### Alpine aport
 https://pkgs.alpinelinux.org/packages?name=signal-cli
+
+### Fedora / Enterprise Linux (RPM)
+Until included in Fedora or EPEL see here for more information: https://github.com/pbiering/signal-cli-rpm

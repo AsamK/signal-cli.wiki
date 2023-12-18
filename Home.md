@@ -24,6 +24,7 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
     * https://github.com/digitalbodhi/sigmsg (send via REST API and a receive msg async eventloop relying directly on the signal-cli docker image in json-rpc mode)
     * https://github.com/yjeanrenaud/signal-cli-bot (a simple chatbot framework to build a signal (news) channel)  
     * https://github.com/yjeanrenaud/signal-cli-newschannel (send updates of an RSS feed via signal as a signal (news) channel. It depends on [signal-cli-bot](https://github.com/yjeanrenaud/signal-cli-bot))
+    * https://github.com/mathisdt/signal-multicast-bot ("mailing lists" on Signal, for announcement-like communication: users don't know who else is on the list, everyone gets the messages in a one-to-one chat)
 
 * Python libs:
 

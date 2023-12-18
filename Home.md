@@ -25,6 +25,7 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
     * https://github.com/yjeanrenaud/signal-cli-bot (a simple chatbot framework to build a signal (news) channel)  
     * https://github.com/yjeanrenaud/signal-cli-newschannel (send updates of an RSS feed via signal as a signal (news) channel. It depends on [signal-cli-bot](https://github.com/yjeanrenaud/signal-cli-bot))
     * https://github.com/mathisdt/signal-multicast-bot ("mailing lists" on Signal, for announcement-like communication: users don't know who else is on the list, everyone gets the messages in a one-to-one chat)
+    * https://github.com/mathisdt/signal-archive-bot (automatically archive any media received via groups)
 
 * Python libs:
 

@@ -10,6 +10,9 @@ https://media.projektzentrisch.de/temp/signal-cli/
 
 ## Linux packages
 
+### Flathub
+https://flathub.org/apps/org.asamk.SignalCli
+
 ### Arch Linux (AUR)
 https://aur.archlinux.org/packages/signal-cli/
 

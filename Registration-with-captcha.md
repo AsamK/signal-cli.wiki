@@ -8,10 +8,12 @@ When you have the captcha code, execute the `register` command again with the `-
 signal-cli -u USERNAME register --captcha signal-recaptcha...03AG...Uonw
 ```
 
-If you do not get any error, you can proceed with the verify command. If you get the error `Invalid captcha given.`, try to get the captcha again (the captcha is good for a short period of time).
+If you do not get any error, you can proceed with the verify command. If you get the error `Invalid captcha given.`, try to get the captcha again (the captcha is only valid for a short period of time).
 
 ## Get captcha token
 To get the token, go to https://signalcaptchas.org/registration/generate.html
+
+You need to open the page on the same device that runs the signal-cli register command (or at least a device that has the same external IP address).
 
 (If the token from that page doesn't work, you can try https://signalcaptchas.org/challenge/generate.html)
 
@@ -34,4 +36,5 @@ signal-cli -a $PHONE_NR verify 123456
 ```bash
 signal-cli -a ACCOUNT send -m "This is a message" ACCOUNT
 ```
-* Note that this will disable the authentication of your phone/main device. If you want to use your phone and signal-cli at the same time, you can follow [these instructions](https://github.com/AsamK/signal-cli/wiki/Linking-other-devices-%28Provisioning%29).
+
+Note that this will disable the authentication of your phone/main device. If you want to use your phone and signal-cli at the same time, you can follow [these instructions](https://github.com/AsamK/signal-cli/wiki/Linking-other-devices-%28Provisioning%29).

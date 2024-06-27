@@ -8,7 +8,7 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
 
 * Bash scripts:
 
-    * https://github.com/meribold/signal-cli.bash  (with message notification)  
+    * https://github.com/meribold/signal-cli.bash (Archived)(with message notification)  
     * https://github.com/TopView/signal-say  (without message notification)  
     * https://gist.github.com/n8fr8/9a4b693a6985ba97d5ce4632143f8994 (Simple batch sending script)  
     * https://github.com/camwebb/signal-cli-wrapper (Script for easier use of signal-cli)   

@@ -25,6 +25,7 @@ Builds for some additional platforms are available in
     * `libsignal_jni_soNNNN_ubuntu1804_{amd64,i686,arm64,armv7,mips64el,mipsel,s390x,sparc64}.gz` _(these require `glibc` v2.25 or newer)_
     * `libsignal_jni_soNNNN_ubuntu1604_{ppc64,ppc64el}.gz` _(these require `glibc` v2.22 or newer)_
     * `libsignal_jni_soNNNN_ubuntu1604_{amd64,i686,arm64,armv7,mips64el,mipsel,powerpc,s390x,sparc64}.gz` _(these require `glibc` v2.18 or newer)_
+    * `libsignal_jni_soNNNN_ubuntu1304_{amd64,i686}.gz` _(these require `glibc` v2.16 or newer)_
 
 ## Manual build
 

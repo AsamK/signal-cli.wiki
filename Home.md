@@ -71,10 +71,10 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
 
     * https://github.com/isamert/scli/
 
-* A TUI for signal messenger, written in Go 
+* A TUI for signal messenger, written in Go (Archived)
 
     * https://github.com/derricw/siggo
 
-* A Curses-backed terminal interface for Signal
+* A Curses-backed terminal interface for Signal ([Stale](https://github.com/jwoglom/signal-curses/issues/21#issuecomment-1840028653))
 
     * https://github.com/jwoglom/signal-curses

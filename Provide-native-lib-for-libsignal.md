@@ -15,7 +15,9 @@ Builds for some additional platforms are available in
   * **macOS:** amd64/x86_64, arm64/aarch64 _(these require Darwin v14 or newer)_
   * **Windows:** amd64/x86_64
 * https://gitlab.com/packaging/libsignal-client/
-  * **Linux:** amd64/x86_64, arm64/aarch64, armv7 _(these require `glibc` v2.28 or newer)_
+  * **Linux:**
+    * amd64/x86_64 _(requires `glibc` v2.17 or newer)_
+    * arm64/aarch64, armv7 _(these require `glibc` v2.28 or newer)_
 * https://media.projektzentrisch.de/temp/signal-cli/
   * **Linux:** amd64/x86_64, arm64/aarch64, armv7, i686, loong64, mips64, mips64el, mips, mipsel, powerpc, ppc64, ppc64el, riscv64, s390x, sparc64
     * _all artefacts require `glibc` v2.29 (riscv64: v2.28; loong64: v2.36) or newer_

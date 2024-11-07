@@ -13,6 +13,7 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
     * https://gist.github.com/n8fr8/9a4b693a6985ba97d5ce4632143f8994 (Simple batch sending script)  
     * https://github.com/camwebb/signal-cli-wrapper (Script for easier use of signal-cli)   
     * https://github.com/xyz-nobody/signal-cli-tools-script (An automatic answering chatbot with forwarding of the initial message to a new number)
+    * https://gist.github.com/Tsjippy/33dae49d1b4c7092c42c68c10d225082 A script to install signal-cli on an RPI
 
 * Python scripts:
 

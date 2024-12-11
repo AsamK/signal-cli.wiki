@@ -23,7 +23,7 @@ Builds for some additional platforms are available in
     * _all artefacts require `glibc` v2.29 (riscv64: v2.28; loong64: v2.36) or newer_
 * [https://media.projektzentrisch.de/temp/signal-cli/**tests**/](https://media.projektzentrisch.de/temp/signal-cli/tests/)
   * Artefacts that require `musl` instead of `glibc` (only briefly tested in Alpine Linux containers):
-    * `libsignal_jni_soNNNN_ubuntu2004_{amd64,i686,arm64,armv7,ppc64el,riscv64,s390x}-musl.gz`
+    * `libsignal_jni_soNNNN_ubuntu2004_{amd64,i686,arm64,armv7,loong64,ppc64el,riscv64,s390x}-musl.gz`
   * Artefacts cross-built against header files and libraries of previous, still supported Ubuntu LTS releases:
     * `libsignal_jni_soNNNN_ubuntu1804_{powerpc,ppc64,ppc64el,riscv64}.gz` _(these require `glibc` v2.27 or newer)_
     * `libsignal_jni_soNNNN_ubuntu1804_{amd64,i686,arm64,armv7,mips64,mips64el,mips,mipsel,s390x,sparc64}.gz` _(these require `glibc` v2.25 or newer)_

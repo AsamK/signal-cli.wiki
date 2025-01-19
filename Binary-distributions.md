@@ -24,7 +24,7 @@ https://flathub.org/apps/org.asamk.SignalCli
 https://aur.archlinux.org/packages/signal-cli/
 
 ### Debian/Ubuntu
-https://packaging.gitlab.io/signal-cli/installation/standalone/ - _built on Debian 10 Buster w/ glibc 2.28_
+https://packaging.gitlab.io/signal-cli/installation/standalone/ - _built on Debian 11 Bullseye w/ glibc 2.31_
 
 ### FreeBSD port
 https://www.freshports.org/net-im/signal-cli

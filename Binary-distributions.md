@@ -15,7 +15,7 @@ https://media.projektzentrisch.de/temp/signal-cli/
 
 ### Standalone `signal-cli-client` binaries
 [https://media.projektzentrisch.de/temp/signal-cli/**tests**/](https://media.projektzentrisch.de/temp/signal-cli/tests/)
-* Binaries `signal-cli-client*_linux_{amd64,arm64,i686,armv7}-static.gz` are statically linked and come without dependencies
+* Binaries `signal-cli-client*_linux_{amd64,arm64,armv7,i686,loong64,riscv64}-static.gz` are statically linked and come without dependencies
 * Binaries `signal-cli-client*_windows_{amd64,arm64}-mingw_gnullvm.gz` require the Universal C Runtime (UCRT), available for Windows Vista or newer
 
 ## Docker

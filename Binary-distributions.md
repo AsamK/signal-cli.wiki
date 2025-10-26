@@ -2,7 +2,7 @@ In addition to the binary x86_64 builds for Linux/Windows/macOS on the [releases
 
 ## Standalone `signal-cli` binaries (for aarch64/arm64, x86_64/amd64 devices)
 https://media.projektzentrisch.de/temp/signal-cli/
-* Binaries `signal-cli*_ubuntu2004_{amd64,arm64}.gz` are built on Ubuntu "Focal Fossa" (20.04 LTS) and require glibc v2.29 or newer
+* Binaries `signal-cli*_ubuntu2004_{amd64,arm64}.gz` are built on Ubuntu "Focal Fossa" (20.04 LTS) and require glibc v2.30 or newer
 * (Updated after local deployment; releases without feature changes/bugfixes affecting the binary are skipped.)
 
 [https://media.projektzentrisch.de/temp/signal-cli/**tests**/](https://media.projektzentrisch.de/temp/signal-cli/tests/)

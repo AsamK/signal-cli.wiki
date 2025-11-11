@@ -14,6 +14,7 @@ See the [man page](https://github.com/AsamK/signal-cli/blob/master/man/signal-cl
     * https://github.com/camwebb/signal-cli-wrapper (Script for easier use of signal-cli)   
     * https://github.com/xyz-nobody/signal-cli-tools-script (An automatic answering chatbot with forwarding of the initial message to a new number)
     * https://gist.github.com/Tsjippy/33dae49d1b4c7092c42c68c10d225082 A script to install signal-cli on an RPI
+    * https://gist.github.com/pharmankur/bedaf9924c349f353ef4609230a974e7 Script to Easily Install signal-cli in Linux [ Debian / Ubuntu / Linux Mint ] and Link it to SIGNAL mobile app using QRCode , with creation of easy to use alias [ viz signal-cli-login and signal-status ]
 
 * Python scripts:
 

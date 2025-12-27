@@ -1,1 +1,0 @@
-[signal-cli](https://github.com/theeternalvecna0/signal-cli)

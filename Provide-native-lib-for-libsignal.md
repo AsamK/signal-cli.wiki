@@ -88,6 +88,12 @@ Or this command to build the signal-cli graalvm native version.
 $ ./gradlew -Plibsignal_client_path="/PATH/TO/libsignal-client/java/client/build/libs/libsignal-client-0.15.0.jar" nativeCompile
 ```
 
+Finally after doing a
+```sh
+$ ./gradlew -Plibsignal_client_path="/PATH/TO/libsignal-client/java/client/build/libs/libsignal-client-0.15.0.jar" installDist
+```
+one can find the `signal-cli` script in `/PATH/TO/libsignal-client/java/client/build/install/signal-cli/bin/signal-cli`
+
 #### Option 2: Replace just native library file (.so, .dll, .dylib)
 
 Once you have your library file, it can be bundled in the root of the `libsignal-client-*.jar` file. 

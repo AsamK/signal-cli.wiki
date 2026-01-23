@@ -8,7 +8,7 @@
 
 * Trust new key, after having verified it
 
-      signal-cli -u USERNAME trust -v SAFETEY_NUMBER NUMBER
+      signal-cli -u USERNAME trust -v SAFETY_NUMBER NUMBER
 
 * Trust new key, without having verified it. Only use this if you don't care about security
 

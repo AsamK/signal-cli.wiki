@@ -29,8 +29,8 @@ https://flathub.org/apps/org.asamk.SignalCli
 ### Arch Linux (AUR)
 https://aur.archlinux.org/packages/signal-cli/
 
-### Debian/Ubuntu [amd64,arm64]
-https://packaging.gitlab.io/signal-cli/installation/standalone/ - _built on Debian 11 Bullseye w/ glibc 2.31_
+### Debian/Ubuntu [amd64, arm64]
+https://packaging.gitlab.io/signal-cli/installation/standalone/ _(built using [Zig](https://codeberg.org/ziglang/zig), require glibc v2.17 or newer)_
 
 ### FreeBSD port
 https://www.freshports.org/net-im/signal-cli

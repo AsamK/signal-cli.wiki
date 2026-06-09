@@ -31,6 +31,8 @@ Builds for some additional platforms are available in
   * **Windows:** 
     * Artefacts `libsignal_jni_dllNNNN_windows_amd64-ucrt.gz` require the Universal C Runtime (UCRT), available for Windows Vista or newer
 
+* https://www.freshports.org/net-im/libsignal (FreeBSD 14/15/16 port: aarch64, amd64)
+
 ## Manual build
 
 ### Dependencies

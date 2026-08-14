@@ -84,7 +84,7 @@ The message is contained in the line starting with
 # Extra links and guides
 
 ### Automate the installation
-[A Python script](https://gist.github.com/Vic3198/f0c9e17ef3d70e7b8c066bfd8cf4db2d) to automate the installation of signal-cli for using with the DBus service. This scripts installs signal-cli, setup the DBus service and helps you add an account (either as master or slave device).
+[A Python script](https://gist.github.com/Vic3198/f0c9e17ef3d70e7b8c066bfd8cf4db2d) to automate the installation of signal-cli for using with the DBus service. This scripts installs signal-cli, setup the DBus service and helps you add an account (either as primary or secondary device).
 Must be run with superuser rights ('sudo').
 
 [A BASH Script](https://gist.github.com/pharmankur/bedaf9924c349f353ef4609230a974e7) To easily install signal-cli in Linux [ Debian / Ubuntu / Linux Mint ] and Link it to SIGNAL mobile app using QRCode , with creation of easy to use alias [ viz signal-cli-login and signal-cli-status ]

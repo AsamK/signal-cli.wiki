@@ -10,8 +10,8 @@ Builds for some additional platforms are available in
 
 * https://github.com/exquo/signal-libs-build/
   * **Linux:**
-    * amd64/x86_64 _(variant 1 requires `glibc` v2.30 or newer, variant 2 requires `musl libc`)_
-    * arm64/aarch64, armv7, i386 _(these require `glibc` v2.30 or newer)_
+    * amd64/x86_64 _(variant 1 requires `glibc` v2.28 or newer, variant 2 requires `musl libc`)_
+    * arm64/aarch64, armv7, i686 _(these require `glibc` v2.34 or newer)_
   * **macOS:** amd64/x86_64, arm64/aarch64 _(these require Darwin v14 or newer)_
   * **Windows:** amd64/x86_64
 * https://media.projektzentrisch.de/temp/signal-cli/

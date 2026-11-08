@@ -18,6 +18,11 @@ Builds for some additional platforms are available in
   * **Linux:** amd64/x86_64, arm64/aarch64, armv7, i686, loong64, mips64, mips64el, mips, mipsel, powerpc, ppc64, ppc64el, riscv64, s390x, sparc64
     * _all artefacts require `glibc` v2.30 (loong64: v2.36) or newer_
 * [https://media.projektzentrisch.de/temp/signal-cli/**tests**/](https://media.projektzentrisch.de/temp/signal-cli/tests/)
+  * **FreeBSD(/GhostBSD), NetBSD, OpenBSD:**
+    * Artefacts cross-built using [Zig](https://codeberg.org/ziglang/zig) and [cargo-zigbuild](https://github.com/rust-cross/cargo-zigbuild) (_currently still untested, feedback/third-party tests are welcome_):
+      * `libsignal_jni_soNNNN_freebsd_{amd64,arm64,i686,armv7,riscv64}.gz`
+      * `libsignal_jni_soNNNN_netbsd_{amd64,arm64,i686,armv7,riscv64}.gz`
+      * `libsignal_jni_soNNNN_openbsd_{amd64,arm64,i686,powerpc64,powerpc,riscv64,sparc64}.gz`
   * **Linux:**
     * Artefacts that require `musl` instead of `glibc` (only briefly tested in Alpine Linux containers):
       * `libsignal_jni_soNNNN_ubuntu2004_{amd64,i686,arm64,armv7,loong64,mips64,mips64el,mips,mipsel,ppc64el,riscv64,s390x}-musl.gz`
@@ -28,15 +33,10 @@ Builds for some additional platforms are available in
     * Artefacts cross-built against header files and libraries of the unsupported older Ubuntu release 13.10 (libsignal v0.101.0 and later versions made this difficult and currently necessitate the use of [`patchelf`](https://github.com/nixos/patchelf); libsignal v0.87.4 and later versions require a C++ standard library at runtime which adheres to CXXABI_1.3.9 introduced with GCC 5.1.0 that is usually not available by default on older systems, [see here](https://github.com/signalapp/libsignal/releases/tag/v0.87.4)):
       * `libsignal_jni_soNNNN_ubuntu1310_arm64.gz` _(requires `glibc` v2.17 or newer)_
       * `libsignal_jni_soNNNN_ubuntu1310_{amd64,armv7,i686}.gz` _(these require `glibc` v2.16 or newer)_
-  * **FreeBSD(/GhostBSD), NetBSD, OpenBSD:**
-    * Artefacts cross-built using [Zig](https://codeberg.org/ziglang/zig) and [cargo-zigbuild](https://github.com/rust-cross/cargo-zigbuild) (_currently still untested, feedback/third-party tests are very welcome_):
-      * `libsignal_jni_soNNNN_freebsd_{amd64,arm64,i686,armv7,riscv64}.gz`
-      * `libsignal_jni_soNNNN_netbsd_{amd64,arm64,i686,armv7,riscv64}.gz`
-      * `libsignal_jni_soNNNN_openbsd_{amd64,arm64,i686,powerpc64,powerpc,riscv64,sparc64}.gz`
   * **Windows:** 
     * Artefacts `libsignal_jni_dllNNNN_windows_amd64-ucrt.gz` require the Universal C Runtime (UCRT), available for Windows Vista or newer
 
-* https://www.freshports.org/net-im/libsignal (FreeBSD 14/15/16 port: aarch64, amd64)
+* https://www.freshports.org/net-im/libsignal (FreeBSD 14/15/16 port: amd64)
 
 ## Manual build
 
